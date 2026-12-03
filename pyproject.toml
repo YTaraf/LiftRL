@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liftrl"
+version = "0.1.0"
+description = "An educational project for conservative, personalized strength-training progression research."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "matplotlib>=3.7", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+notebooks = ["jupyter>=1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

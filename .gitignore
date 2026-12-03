@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Personal workout data: keep raw and processed records out of Git.
+data/raw/**
+data/processed/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Local outputs
+experiments/results/**
+reports/figures/**
+!experiments/results/.gitkeep
+!reports/figures/.gitkeep
+.DS_Store
