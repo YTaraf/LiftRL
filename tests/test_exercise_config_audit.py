@@ -1,9 +1,16 @@
+"""Checks for evidence-separated exercise configuration audits."""
+
 import pandas as pd
 
 from liftrl.evaluation.exercise_config_audit import build_exercise_audit
 
 
 def test_audit_separates_observations_from_unconfirmed_settings():
+    """Check that observed session data stays separate from proposed settings.
+
+    Returns:
+        None; asserts history counts, set mode, defaults, and unknown units.
+    """
     frame = pd.DataFrame({
         "Workout_ID":[1,1,1,2,2,2], "Date":["2026-01-01"]*3+["2026-01-08"]*3,
         "Exercise":["Cable Row"]*6, "Set_Number":[1,2,3]*2,
@@ -20,6 +27,11 @@ def test_audit_separates_observations_from_unconfirmed_settings():
 
 
 def test_name_similarity_is_flagged_but_not_merged():
+    """Check that similar labels are reported while remaining distinct exercises.
+
+    Returns:
+        None; asserts both names remain and the pair is marked unmerged.
+    """
     rows = []
     for exercise in ["Cable Row", "Cable Rows"]:
         for workout in [1, 2]:
@@ -33,6 +45,11 @@ def test_name_similarity_is_flagged_but_not_merged():
 
 
 def test_confirmed_bodyweight_zero_load_counts_as_valid_session():
+    """Check that zero added weight is valid for a confirmed bodyweight exercise.
+
+    Returns:
+        None; asserts both sessions remain available for statistics.
+    """
     rows = []
     for workout in [1, 2]:
         for number in range(1, 4):

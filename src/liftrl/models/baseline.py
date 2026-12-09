@@ -11,6 +11,25 @@ Action = Literal["increase", "maintain", "decrease", "review"]
 
 @dataclass(frozen=True)
 class ExerciseConfig:
+    """Validated progression thresholds and load bounds for one exercise.
+
+    Args:
+        target_min_reps: Lower bound of the exercise's target range.
+        target_max_reps: Upper bound of the exercise's target range.
+        expected_working_sets: Required working-set count for a recommendation.
+        weight_increment: Full load step used for any increase or decrease.
+        min_history_sessions: Minimum valid historical sessions required.
+        history_window: Number of recent sessions considered for a decision.
+        permitted_final_set_decline: Allowed first-to-last rep drop for progression.
+        substantial_decline: Rep drop threshold supporting a reduction decision.
+        max_weight_change_fraction: Largest single increment relative to current load.
+        min_weight: Minimum allowed recommended load.
+        max_weight: Optional maximum allowed recommended load.
+        bodyweight_load: Bodyweight component added to recorded external load.
+
+    Raises:
+        ValueError: If targets, limits, increments, or bodyweight are invalid.
+    """
     target_min_reps: int
     target_max_reps: int
     expected_working_sets: int
@@ -25,6 +44,14 @@ class ExerciseConfig:
     bodyweight_load: float = 0.0
 
     def __post_init__(self) -> None:
+        """Validate targets and bounds after dataclass fields are initialized.
+
+        Returns:
+            None.
+
+        Raises:
+            ValueError: If any configuration value is outside its valid range.
+        """
         if self.target_min_reps < 1 or self.target_max_reps < self.target_min_reps:
             raise ValueError("Repetition target range must be positive and ordered.")
         if self.expected_working_sets < 1 or self.weight_increment <= 0:
@@ -43,6 +70,21 @@ class ExerciseConfig:
 
 @dataclass
 class Recommendation:
+    """One action with the load basis and historical evidence used to choose it.
+
+    Attributes:
+        exercise: Exercise receiving the recommendation.
+        action: Increase, maintain, decrease, or review.
+        previous_weight: Current recorded load or total resistance.
+        recommended_weight: Proposed recorded load or total resistance.
+        target_reps: Configured repetition interval.
+        set_reps: Ordered reps from the latest session.
+        reason: Plain-language explanation for the action.
+        history_context: Recent session-level decisions and evidence.
+        weight_basis: Whether loads mean recorded weight or total resistance.
+        previous_external_load: Added load for a bodyweight exercise, if applicable.
+        recommended_external_load: Proposed added load for a bodyweight exercise.
+    """
     exercise: str
     action: Action
     previous_weight: float | None
@@ -56,22 +98,37 @@ class Recommendation:
     recommended_external_load: float | None = None
 
     def to_dict(self) -> dict[str, object]:
-        """Serialize the recommendation for reporting or an application API."""
+        """Serialize all recommendation fields for reports or an application API.
+
+        Returns:
+            A dictionary containing the action, load basis, explanation, and evidence.
+        """
         return asdict(self)
 
 
 def _session_decision(reps: list[int], config: ExerciseConfig) -> tuple[Action, str]:
-    """Classify one ordered set sequence using visible fatigue rules."""
+    """Classify one ordered set sequence using target hits and fatigue rules.
+
+    Args:
+        reps: Whole-number repetitions in set order.
+        config: Exercise-specific target and decline thresholds.
+
+    Returns:
+        The session action and a user-facing explanation.
+    """
     if not reps:
         return "review", "No valid working-set repetitions are available."
+    # Compare the sets in sequence; session averages would hide late-set fatigue.
     below = sum(value < config.target_min_reps for value in reps)
     first_to_last_decline = reps[0] - reps[-1]
     modest_final_decline = first_to_last_decline <= config.permitted_final_set_decline
     all_in_range = all(config.target_min_reps <= value <= config.target_max_reps for value in reps)
     reaches_top = reps[-1] >= config.target_max_reps - config.permitted_final_set_decline
 
+    # A large decline across several low sets is stronger evidence to reduce load.
     if below >= 2 and first_to_last_decline >= config.substantial_decline:
         return "decrease", "Multiple sets were below target with a substantial first-to-last decline."
+    # A modest final-set drop is allowed when every set still reaches the target.
     if all_in_range and modest_final_decline and reaches_top:
         return "increase", "All sets reached the target range; the final-set decline was modest."
     if below >= 2 and min(reps) <= config.target_min_reps - 2 and first_to_last_decline >= 2:
@@ -80,11 +137,22 @@ def _session_decision(reps: list[int], config: ExerciseConfig) -> tuple[Action, 
 
 
 def _weight_for(action: Action, previous: float, config: ExerciseConfig) -> tuple[float | None, str | None]:
+    """Apply one configured increment and enforce load limits.
+
+    Args:
+        action: Session-level increase, maintain, decrease, or review decision.
+        previous: Latest valid working load or total resistance.
+        config: Increment, percentage cap, and absolute load bounds.
+
+    Returns:
+        Proposed load and no error, or ``None`` with a review explanation.
+    """
     if action == "maintain":
         return previous, None
     if action not in {"increase", "decrease"}:
         return None, None
     permitted_change = previous * config.max_weight_change_fraction
+    # Never invent a smaller step when the configured increment does not fit.
     steps = math.floor((permitted_change + 1e-12) / config.weight_increment)
     if steps < 1:
         return None, "The configured increment exceeds the permitted change limit; review configuration."
@@ -105,7 +173,16 @@ def recommend_next_session(
     exercise_history: list[pd.DataFrame],
     config: ExerciseConfig | None,
 ) -> Recommendation:
-    """Recommend one next-session action from ordered historical working sets."""
+    """Recommend one next-session action from recent ordered working-set sessions.
+
+    Args:
+        exercise: Exact exercise name being evaluated.
+        exercise_history: Chronological session DataFrames from the session builder.
+        config: Exercise configuration, or ``None`` when it is missing.
+
+    Returns:
+        An explained recommendation; incomplete or inconsistent evidence yields review.
+    """
     if config is None:
         return Recommendation(exercise, "review", None, None, None, [], "Exercise target configuration is required.", [])
     basis = (f"total resistance ({config.bodyweight_load:g} lb bodyweight + external load)"
@@ -114,6 +191,7 @@ def recommend_next_session(
         return Recommendation(exercise, "review", None, None, (config.target_min_reps, config.target_max_reps), [],
                               f"Need {config.min_history_sessions} valid sessions; found {len(exercise_history)}.", [],
                               weight_basis=basis)
+    # Evaluate only the recent configured window, ordered by workout date.
     history = sorted(exercise_history, key=lambda s: (s.attrs.get("date"), str(s.attrs.get("workout_id"))))[-config.history_window:]
     contexts: list[dict[str, object]] = []
     decisions: list[Action] = []

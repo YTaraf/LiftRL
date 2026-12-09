@@ -6,13 +6,27 @@ import pandas as pd
 def build_exercise_sessions(
     frame: pd.DataFrame, exercise: str, bodyweight_load: float = 0.0
 ) -> tuple[list[pd.DataFrame], list[str]]:
-    """Return ordered sessions, converting external load to total resistance when configured."""
+    """Build validated, ordered working-set sessions for one exercise.
+
+    Args:
+        frame: Prepared workout rows with parsed dates and Boolean warm-up flags.
+        exercise: Exact exercise name to select.
+        bodyweight_load: Bodyweight offset in pounds; external load is added to it.
+
+    Returns:
+        Chronologically sorted session DataFrames and warnings for excluded data.
+
+    Raises:
+        ValueError: If ``bodyweight_load`` is negative.
+        KeyError: If required workout columns are missing.
+    """
     if bodyweight_load < 0:
         raise ValueError("Bodyweight load cannot be negative.")
     selected = frame.loc[frame["Exercise"].astype("string").str.strip() == exercise].copy()
     selected = selected.loc[selected["Is_Warmup"].fillna(True).eq(False)]
     warnings: list[str] = []
     required = ["Workout_ID", "Date", "Set_Number", "Weight", "Reps"]
+    # If one working set is incomplete, exclude its whole session from recommendations.
     incomplete = selected[required].isna().any(axis=1)
     bad_sessions = set(
         map(tuple, selected.loc[incomplete, ["Workout_ID", "Date"]].dropna().drop_duplicates().to_numpy())
@@ -21,12 +35,14 @@ def build_exercise_sessions(
         warnings.append(f"{int(incomplete.sum())} working-set rows have missing required values; affected sessions require review.")
     selected = selected.loc[~selected.apply(lambda row: (row["Workout_ID"], row["Date"]) in bad_sessions, axis=1)]
     selected = selected.dropna(subset=required)
+    # Reject IDs assigned to multiple dates rather than mixing their sets.
     inconsistent_ids = selected.groupby("Workout_ID")["Date"].nunique()
     inconsistent_ids = set(inconsistent_ids[inconsistent_ids > 1].index)
     if inconsistent_ids:
         warnings.append(f"{len(inconsistent_ids)} workout IDs map to multiple dates; affected sessions require review.")
         selected = selected.loc[~selected["Workout_ID"].isin(inconsistent_ids)]
     sessions: list[pd.DataFrame] = []
+    # Validate set order and convert bodyweight plus added load into total resistance.
     for (workout_id, date), group in selected.groupby(["Workout_ID", "Date"], sort=False):
         ordered = group.sort_values("Set_Number", kind="stable").copy()
         if (ordered["Weight"] < 0).any() or (ordered["Reps"] <= 0).any() or (

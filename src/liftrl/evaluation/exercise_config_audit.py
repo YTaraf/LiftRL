@@ -12,7 +12,14 @@ from liftrl.data.load_data import load_workout_data, prepare_workout_data
 
 
 def _loading_type(name: str) -> tuple[str, bool | None]:
-    """Return a name-based loading hypothesis and unilateral hint, if identifiable."""
+    """Infer a loading category and possible unilateral hint from an exercise label.
+
+    Args:
+        name: Exact exercise label from the workout history.
+
+    Returns:
+        A loading-category hypothesis and a unilateral flag; either may be unknown.
+    """
     value = name.lower()
     unilateral = bool(re.search(r"\b(single arm|one arm|single leg|one leg|unilateral|bulgarian|split squat|lunge)\b", value))
     categories = [
@@ -32,7 +39,14 @@ def _loading_type(name: str) -> tuple[str, bool | None]:
 
 
 def _proposed_rep_target(name: str) -> tuple[int, int, str]:
-    """Suggest a review-only moderate rep range from movement-name cues."""
+    """Create a provisional rep-range suggestion from movement-name cues.
+
+    Args:
+        name: Exact exercise label to classify heuristically.
+
+    Returns:
+        Suggested minimum reps, maximum reps, and a rationale for human review.
+    """
     value = name.lower()
     compound_terms = (
         "squat", "deadlift", "bench press", "chest press", "shoulder press", "overhead press",
@@ -47,6 +61,14 @@ def _proposed_rep_target(name: str) -> tuple[int, int, str]:
 
 
 def _session_summary(group: pd.DataFrame) -> dict[str, object]:
+    """Summarize one validated workout session for inventory and step analysis.
+
+    Args:
+        group: One exercise's ordered, complete working sets from a workout.
+
+    Returns:
+        Session date, ID, set count, load range, constant-load flag, and reps.
+    """
     weights = group["Weight"].astype(float)
     reps = group["Reps"].astype(float)
     return {"date": group["Date"].iloc[0], "workout_id": group["Workout_ID"].iloc[0],
@@ -60,13 +82,27 @@ def build_exercise_audit(
     bodyweight_exercises: set[str] | None = None,
     bodyweight_loads: dict[str, float] | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame, dict[str, object]]:
-    """Summarize each exact exercise label; do not merge possible aliases."""
+    """Build observed exercise statistics and separate, reviewable settings proposals.
+
+    Args:
+        frame: Raw set-level workout records.
+        confirmed_weight_unit: User-confirmed workbook unit, if known.
+        bodyweight_exercises: Names for which zero recorded load is valid external load.
+        bodyweight_loads: Bodyweight offsets in pounds for total-resistance statistics.
+
+    Returns:
+        An exercise inventory, possible-name-match pairs, and a proposal payload.
+
+    Raises:
+        ValueError: If the frame is missing required workout columns.
+    """
     clean, quality = prepare_workout_data(frame)
     bodyweight_exercises = bodyweight_exercises or set()
     bodyweight_loads = bodyweight_loads or {}
     clean["Exercise"] = clean["Exercise"].astype("string").str.strip()
     warmup = clean["Is_Warmup"].fillna(True)
     working = clean.loc[~warmup & clean["Exercise"].notna()].copy()
+    # Count exposures separately from valid sessions so excluded data stays visible.
     performed_counts = (working.dropna(subset=["Workout_ID", "Date"])
                         .drop_duplicates(["Exercise", "Workout_ID", "Date"])
                         .groupby("Exercise").size().to_dict())
@@ -93,11 +129,13 @@ def build_exercise_audit(
         summary["weight_min"] += float(bodyweight_loads.get(str(exercise), 0))
         summary["weight_max"] += float(bodyweight_loads.get(str(exercise), 0))
         grouped_sessions.setdefault(str(exercise), []).append(summary)
+    # Only complete, sequential sessions contribute to performance distributions.
     valid = pd.concat(valid_frames, ignore_index=True) if valid_frames else working.iloc[0:0].copy()
 
     all_labels = sorted(set(clean["Exercise"].dropna().astype(str).str.strip()) - {""})
     inventory_rows: list[dict[str, object]] = []
     proposal: dict[str, object] = {}
+    # Build separate observed statistics and editable settings for every exact name.
     for exercise in all_labels:
         target_min, target_max, target_rationale = _proposed_rep_target(exercise)
         sessions = sorted(grouped_sessions.get(exercise, []), key=lambda s: (s["date"], str(s["workout_id"])))
@@ -114,6 +152,7 @@ def build_exercise_audit(
         total_step_observations = sum(step_counts.values())
         candidate_increment = None
         candidate_status = "insufficient or inconsistent step evidence; user choice needed"
+        # Adjacent constant-load session differences are clues, not equipment specs.
         if total_step_observations >= 3:
             top_count = max(step_counts.values())
             most_common_step = min(step for step, occurrences in step_counts.items() if occurrences == top_count)
@@ -210,12 +249,26 @@ def build_exercise_audit(
 
 
 def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
-    """Generate local private CSV and JSON audit artifacts."""
+    """Generate private inventory and configuration-review files for the routine.
+
+    Args:
+        input_path: Source workbook or CSV containing workout set records.
+        output_dir: Local folder containing ``user_reviewed_settings.json`` and outputs.
+
+    Returns:
+        None. Writes the inventory, proposal, metadata, and filtered routine set rows.
+
+    Raises:
+        FileNotFoundError: If the source workbook or reviewed settings are absent.
+        ValueError: If configured routine exercises or settings are invalid.
+    """
     frame = load_workout_data(input_path)
     output = Path(output_dir)
     output.mkdir(parents=True, exist_ok=True)
+    # Reviewed settings are local because they contain the user's routine and preferences.
     settings_path = output / "user_reviewed_settings.json"
     reviewed_settings = json.loads(settings_path.read_text())
+    # Keep the working inventory scoped to the user's selected routine.
     routine_by_day = reviewed_settings["current_routine_by_day"]
     current_routine = {name for names in routine_by_day.values() for name in names}
     reviewed_conventions = reviewed_settings.get("loading_conventions", {})
@@ -238,6 +291,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
         frame, confirmed_weight_unit="lb", bodyweight_exercises=bodyweight_exercises,
         bodyweight_loads=reviewed_bodyweight,
     )
+    # Fail clearly if a configured routine label is absent from the source workbook.
     available = set(inventory["exercise"])
     unknown = current_routine - available
     if unknown:
@@ -249,6 +303,14 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
     payload["insufficient_history_exercises"] = [name for name in payload["insufficient_history_exercises"] if name in current_routine]
 
     def convention_status(name: str) -> str:
+        """Describe whether the exercise's recorded loading convention was confirmed.
+
+        Args:
+            name: Exercise label being audited.
+
+        Returns:
+            A concise confirmation status for the audit table.
+        """
         convention = reviewed_conventions.get(name, "")
         if "unresolved" in convention:
             return "partially confirmed; loading scale unresolved"
@@ -256,6 +318,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
             return "user-confirmed"
         return "name-based hypothesis; confirm"
 
+    # Replace name-based defaults with the user's reviewed exercise settings.
     for exercise, config in payload["proposed_exercises"].items():
         if exercise in reviewed_increments:
             increment = float(reviewed_increments[exercise])
@@ -263,7 +326,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
                 raise ValueError(f"Weight increment must be positive for {exercise}.")
             config["weight_increment"] = increment
             config["minimum_permitted_weight_change"] = 0
-            config["weight_change_proposal_rationale"] = "User-confirmed practical load increment; maximum permitted change remains unset."
+            config["weight_change_proposal_rationale"] = "User-confirmed load increment; maximum change is one increment per session."
             config["weight_increment_status"] = "user-confirmed"
         else:
             config["weight_increment_status"] = config["weight_increment_candidate_status"]
@@ -316,6 +379,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
             config["expected_working_sets_status"] = "user-confirmed"
         else:
             config["expected_working_sets_status"] = "historical mode; user-reviewed default"
+        config["configuration_status"] = "user-reviewed for current routine"
         config["in_current_routine"] = exercise in current_routine
         if exercise in reviewed_conventions:
             config["loading_convention"] = reviewed_conventions[exercise]
@@ -325,6 +389,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
                 config["unilateral_status"] = "user-confirmed single-arm"
         elif config["loading_convention"] == "lb per dumbbell (user-confirmed)":
             config["loading_convention_status"] = "user-confirmed"
+    # Attach confirmed conventions after the historical metrics are calculated.
     inventory["loading_convention"] = inventory["exercise"].map(
         lambda name: reviewed_conventions.get(name, "lb per dumbbell (user-confirmed)"
                                               if payload["proposed_exercises"][name]["loading_type_name_hypothesis"] == "dumbbell"
@@ -343,6 +408,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
     )
     inventory["in_current_routine"] = inventory["exercise"].isin(current_routine)
     inventory["user_confirmed_weight_increment"] = inventory["exercise"].map(reviewed_increments)
+    # Export the private routine slice and review tables separately from source data.
     inventory.to_csv(output / "exercise_inventory.csv", index=False)
     exercise_names = frame["Exercise"].astype("string").str.strip()
     frame.loc[exercise_names.isin(current_routine)].to_csv(output / "current_routine_sets.csv", index=False)
@@ -359,6 +425,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
                               "unilateral_name_hint": evidence["unilateral_name_hint"]})
         config["evidence"] = evidence
     pd.DataFrame(proposal_rows).to_csv(output / "proposed_exercise_configuration.csv", index=False)
+    # Keep unknown machine base resistance explicit instead of estimating it.
     starting_resistance_rows = []
     for exercise, convention in reviewed_conventions.items():
         if "unknown machine starting resistance" in convention:
@@ -376,6 +443,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
         exercise: int(frame.loc[exercise_labels.eq(exercise), "Weight"].eq(0).sum())
         for exercise in bodyweight_exercises
     }
+    # Store concise audit metadata alongside the CSV inventory and configuration.
     report = {"quality_report": payload["quality"],
               "exercise_count": len(inventory),
               "ambiguous_name_pair_count": len(name_pairs),
@@ -399,7 +467,6 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
                   "loading_type_name_hypotheses": inventory[["exercise", "loading_type_name_hypothesis", "unilateral_name_hint"]].to_dict(orient="records"),
               "proposal_notes": [
                   "Rep targets are exercise-specific and user-confirmed. Completed repetitions were not used to infer intended targets; no maximum exceeds 10.",
-                  "No proposed repetition maximum exceeds 10, per user constraint.",
                   "Expected working sets use the observed mode where valid sessions exist; low mode share is flagged for review.",
                   "Historical weight-step candidates came from adjacent constant-load sessions and may reflect skipped steps. The user reviewed an increment for every current-routine exercise; the configured maximum is one increment per session.",
                   "The user-selected minimum history cutoff is eight valid sessions (the exercise-count Q1); it is not a reliability guarantee.",
@@ -410,14 +477,13 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
     report["current_routine_exercises"] = len(current_routine)
     report["historical_nonroutine_exercises_excluded_from_proposal"] = len(available - current_routine)
     (output / "exercise_configuration_audit.json").write_text(json.dumps(report, indent=2, default=str))
-    short_history = inventory.loc[inventory["valid_sessions_for_statistics"] < 8, "exercise"].tolist()
     decisions = [
         "# Current routine audit", "",
         f"This private audit covers the **{len(inventory)} exercises** in the current routine. The source workbook is preserved unchanged; historical exercises outside the routine are excluded from these outputs.", "",
         "## Review notes", "",
         "- Completed repetitions are observations, not intended targets. Rep targets are user-specific, capped at 10, and remain separate from the historical statistics.",
         "- The user confirmed all weights are in pounds, including dumbbell weight per dumbbell. Loading conventions are recorded per exercise; do not compare loads across different conventions.",
-        "- Expected set counts use the observed mode and are proposals. Two-set accessory patterns are retained.",
+        "- Expected set counts use the observed mode unless the user supplied an exercise-specific count; the forearm curl target is two sets.",
         "- The eight-session Q1 cutoff is a screening threshold, not a guarantee that a recommendation is reliable. See `exercise_inventory.csv` for valid and total session counts.",
         "- Historical increment candidates can represent skipped steps. The user reviewed a load increment for every current-routine exercise; at most one configured increment is allowed per session.",
         "- Sessions with different working weights across sets remain review cases, as confirmed by the user.",
@@ -440,6 +506,15 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
 
 
 def main() -> None:
+    """Run the audit command with user-selectable source and output paths.
+
+    Returns:
+        None. Writes routine audit artifacts to the selected output directory.
+
+    Raises:
+        FileNotFoundError: If the source workbook or local reviewed settings are missing.
+        ValueError: If the source schema or saved settings are invalid.
+    """
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", default="data/raw/Exercise_History.xlsx")

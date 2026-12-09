@@ -1,3 +1,5 @@
+"""Checks that chronological evaluation avoids future-data leakage."""
+
 import pandas as pd
 
 from liftrl.evaluation.evaluate_baseline import evaluate
@@ -5,6 +7,11 @@ from liftrl.models.baseline import ExerciseConfig
 
 
 def history_frame():
+    """Create twenty weekly fixed-load sessions for evaluation checks.
+
+    Returns:
+        A set-level DataFrame with a stable 10/10/9 repetition sequence.
+    """
     rows = []
     for index, date in enumerate(pd.date_range("2026-01-01", periods=20, freq="7D")):
         for set_number, reps in enumerate([10, 10, 9], start=1):
@@ -14,6 +21,11 @@ def history_frame():
 
 
 def test_future_workouts_do_not_change_earlier_test_recommendation():
+    """Check that future repetition changes do not leak into the first test result.
+
+    Returns:
+        None; asserts the earlier action, load, and history context stay unchanged.
+    """
     frame = history_frame()
     config = ExerciseConfig(9, 10, 3, 2.5, min_history_sessions=2)
     configs = {"*":config}
@@ -30,6 +42,11 @@ def test_future_workouts_do_not_change_earlier_test_recommendation():
 
 
 def test_generates_one_recommendation_for_each_future_session():
+    """Check that two workouts on one test date get separate recommendations.
+
+    Returns:
+        None; asserts both workout IDs appear once in the results.
+    """
     frame = history_frame()
     test_date = frame["Date"].drop_duplicates().sort_values().iloc[-3]
     extra = frame.loc[frame["Date"] == test_date].copy()

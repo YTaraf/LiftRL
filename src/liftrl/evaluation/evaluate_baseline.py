@@ -13,10 +13,23 @@ from liftrl.models.baseline import ExerciseConfig, Recommendation, recommend_nex
 
 
 def load_configs(path: str | Path) -> dict[str, ExerciseConfig]:
-    """Load per-exercise config and an optional documented default from JSON."""
+    """Load a default baseline config and merge exercise-specific overrides.
+
+    Args:
+        path: JSON file containing ``default`` and optional ``exercises`` settings.
+
+    Returns:
+        Configurations keyed by exercise name, plus ``"*"`` for the default.
+
+    Raises:
+        KeyError: If the required default configuration is missing.
+        TypeError: If the JSON fields do not match ``ExerciseConfig`` parameters.
+        ValueError: If any configuration value fails ``ExerciseConfig`` validation.
+    """
     payload = json.loads(Path(path).read_text())
     default_values = payload["default"]
     default = ExerciseConfig(**default_values)
+    # Let each exercise override only the fields that differ from the default.
     return {"*": default, **{
         name: ExerciseConfig(**{**default_values, **values})
         for name, values in payload.get("exercises", {}).items()
@@ -24,8 +37,21 @@ def load_configs(path: str | Path) -> dict[str, ExerciseConfig]:
 
 
 def evaluate(frame: pd.DataFrame, configs: dict[str, ExerciseConfig]) -> tuple[pd.DataFrame, dict[str, object]]:
-    """Walk the test dates in order, exposing only earlier sessions to each recommendation."""
+    """Evaluate recommendations on chronological test dates without future leakage.
+
+    Args:
+        frame: Prepared workout rows with a parsed ``Date`` column.
+        configs: Exercise-specific configs and a required ``"*"`` fallback.
+
+    Returns:
+        A recommendation row per future exercise session and aggregate evaluation metadata.
+
+    Raises:
+        KeyError: If the default ``"*"`` config is missing.
+        ValueError: If there are too few dated observations to split.
+    """
     train, validation, test = chronological_split(frame)
+    # History begins with pre-test data; add each test date only after its recommendations.
     prior = pd.concat([train, validation], ignore_index=True)
     rows: list[dict[str, object]] = []
     for date in sorted(test["Date"].dropna().unique()):
@@ -65,6 +91,15 @@ def evaluate(frame: pd.DataFrame, configs: dict[str, ExerciseConfig]) -> tuple[p
 
 
 def main() -> None:
+    """Run the command-line holdout evaluation and save private result files.
+
+    Returns:
+        None. Writes a recommendation CSV and a JSON summary under the output path.
+
+    Raises:
+        FileNotFoundError: If the workbook or configuration file is missing.
+        ValueError: If configured exercises are absent or input data cannot be split.
+    """
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
@@ -76,6 +111,7 @@ def main() -> None:
     config_payload = json.loads(Path(args.config).read_text())
     exercise_scope = config_payload.get("exercise_scope")
     if exercise_scope is not None:
+        # Keep off-routine historical exercises out of the configured evaluation.
         normalized_names = raw["Exercise"].astype("string").str.strip()
         available = set(normalized_names.dropna())
         missing_scope = set(exercise_scope) - available
@@ -87,6 +123,7 @@ def main() -> None:
     results, summary = evaluate(frame, configs)
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
+    # Store per-session recommendations locally because they contain personal workout data.
     results.to_csv(output, index=False)
     summary["data_quality"] = report
     summary_path = output.with_suffix(".summary.json")

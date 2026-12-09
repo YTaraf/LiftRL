@@ -5,20 +5,35 @@ from typing import Any
 
 import pandas as pd
 
+# These fields are needed to group, order, and evaluate working sets.
 REQUIRED_COLUMNS = {
     "Workout_ID", "Date", "Exercise", "Set_Number", "Is_Warmup", "Weight", "Reps"
 }
 
 
 def load_workout_data(path: str | Path, sheet_name: str | int = 0) -> pd.DataFrame:
-    """Load CSV or Excel workout rows, preserving extra source columns."""
+    """Load set records from a CSV or Excel workbook.
+
+    Args:
+        path: Source file path. Supported formats are CSV, XLSX, and XLSM.
+        sheet_name: Worksheet name or index for Excel input; defaults to the first sheet.
+
+    Returns:
+        A DataFrame with trimmed column names and all source columns preserved.
+
+    Raises:
+        ValueError: If the format is unsupported or a required column is missing.
+        FileNotFoundError: If the source file does not exist.
+    """
     path = Path(path)
+    # Select the reader from the file extension so extra workbook columns survive.
     if path.suffix.lower() == ".csv":
         frame = pd.read_csv(path)
     elif path.suffix.lower() in {".xlsx", ".xlsm"}:
         frame = pd.read_excel(path, sheet_name=sheet_name)
     else:
         raise ValueError("Supported input formats are CSV, XLSX, and XLSM.")
+    # Normalize header whitespace before checking the required schema.
     frame.columns = frame.columns.astype(str).str.strip()
     missing = sorted(REQUIRED_COLUMNS - set(frame.columns))
     if missing:
@@ -27,7 +42,14 @@ def load_workout_data(path: str | Path, sheet_name: str | int = 0) -> pd.DataFra
 
 
 def _warmup_values(series: pd.Series) -> tuple[pd.Series, pd.Series]:
-    """Return parsed warm-up flags and a mask for unrecognized values."""
+    """Parse common warm-up values and identify values that need review.
+
+    Args:
+        series: Raw warm-up column values from the source file.
+
+    Returns:
+        A nullable Boolean Series and a Boolean mask of unrecognized nonmissing values.
+    """
     normalized = series.astype("string").str.strip().str.lower()
     true_values = {"true", "1", "yes", "y"}
     false_values = {"false", "0", "no", "n"}
@@ -37,12 +59,24 @@ def _warmup_values(series: pd.Series) -> tuple[pd.Series, pd.Series]:
 
 
 def prepare_workout_data(frame: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, Any]]:
-    """Parse fields and report quality issues without dropping or repairing rows."""
+    """Normalize key columns and report data-quality counts without changing row coverage.
+
+    Args:
+        frame: Raw set-level workout records containing all required columns.
+
+    Returns:
+        A normalized copy of the frame and a dictionary of quality counts.
+
+    Raises:
+        ValueError: If any required workout column is absent.
+    """
     missing = sorted(REQUIRED_COLUMNS - set(frame.columns))
     if missing:
         raise ValueError(f"Missing required workout columns: {missing}")
+    # Keep the caller's data untouched while preparing a working copy.
     result = frame.copy()
     report: dict[str, Any] = {"rows": len(result), "exact_duplicate_rows": int(result.duplicated().sum())}
+    # Invalid values become missing and are counted in the quality report.
     result["Date"] = pd.to_datetime(result["Date"], errors="coerce")
     report["invalid_dates"] = int(result["Date"].isna().sum())
     for column in ("Set_Number", "Weight", "Reps"):
@@ -55,6 +89,7 @@ def prepare_workout_data(frame: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, A
     report["nonpositive_weights"] = int((result["Weight"] <= 0).fillna(False).sum())
     report["nonpositive_reps"] = int((result["Reps"] <= 0).fillna(False).sum())
     report["nonpositive_set_numbers"] = int((result["Set_Number"] <= 0).fillna(False).sum())
+    # Flag workout IDs that would otherwise mix records from different dates.
     id_dates = result.groupby("Workout_ID", dropna=False)["Date"].nunique(dropna=True)
     report["workout_ids_with_multiple_dates"] = int((id_dates > 1).sum())
     valid = result.dropna(subset=["Workout_ID", "Exercise", "Set_Number"])

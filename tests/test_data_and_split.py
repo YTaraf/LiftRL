@@ -1,3 +1,5 @@
+"""Checks for workout cleaning, ordered sessions, and chronological partitions."""
+
 import pandas as pd
 import pytest
 
@@ -7,6 +9,11 @@ from liftrl.features.exercise_history import build_exercise_sessions
 
 
 def sample():
+    """Create one workout with a warm-up followed by three working sets.
+
+    Returns:
+        A raw-format DataFrame suitable for loader and session tests.
+    """
     return pd.DataFrame({"Workout_ID":[1,1,1,1], "Date":["2026-01-01"]*4,
                          "Exercise":["Lift"]*4, "Set_Number":[1,2,3,4],
                          "Is_Warmup":["yes","no","no","no"], "Weight":[50,100,100,100],
@@ -14,6 +21,11 @@ def sample():
 
 
 def test_prepare_reports_quality_without_dropping_rows():
+    """Check that normalization reports quality without discarding rows.
+
+    Returns:
+        None; asserts the row count and parsed warm-up values.
+    """
     frame, report = prepare_workout_data(sample())
     assert len(frame) == 4
     assert report["rows"] == 4
@@ -21,6 +33,11 @@ def test_prepare_reports_quality_without_dropping_rows():
 
 
 def test_warmups_removed_and_order_retained():
+    """Check that session construction excludes warm-ups and orders sets.
+
+    Returns:
+        None; asserts only ordered working-set numbers and reps remain.
+    """
     frame, _ = prepare_workout_data(sample())
     sessions, warnings = build_exercise_sessions(frame, "Lift")
     assert not warnings
@@ -29,6 +46,11 @@ def test_warmups_removed_and_order_retained():
 
 
 def test_noncontiguous_numbering_flagged():
+    """Check that a gap in working-set numbers excludes the session.
+
+    Returns:
+        None; asserts no valid session is returned and a warning is present.
+    """
     frame, _ = prepare_workout_data(sample())
     frame.loc[3, "Set_Number"] = 5
     sessions, warnings = build_exercise_sessions(frame, "Lift")
@@ -37,6 +59,11 @@ def test_noncontiguous_numbering_flagged():
 
 
 def test_missing_working_set_data_is_reported():
+    """Check that missing reps invalidate the session and produce a warning.
+
+    Returns:
+        None; asserts the session is excluded and the warning identifies missing data.
+    """
     frame, _ = prepare_workout_data(sample())
     frame.loc[2, "Reps"] = float("nan")
     sessions, warnings = build_exercise_sessions(frame, "Lift")
@@ -45,6 +72,11 @@ def test_missing_working_set_data_is_reported():
 
 
 def test_chronological_split_keeps_same_date_and_workout_together():
+    """Check that each date stays entirely inside one chronological partition.
+
+    Returns:
+        None; asserts the expected partition sizes and disjoint dates.
+    """
     dates = pd.to_datetime(["2026-01-01"]*2 + ["2026-01-02"]*2 + ["2026-01-03"]*2 + ["2026-01-04"]*2)
     frame = pd.DataFrame({"Date":dates,"Workout_ID":[1,1,2,2,3,3,4,4],"Set_Number":[1,2]*4})
     parts = chronological_split(frame, .5, .25)
@@ -54,5 +86,10 @@ def test_chronological_split_keeps_same_date_and_workout_together():
 
 
 def test_split_requires_valid_dates():
+    """Check that too few distinct workout dates cannot be split.
+
+    Returns:
+        None; asserts ``chronological_split`` raises ``ValueError``.
+    """
     with pytest.raises(ValueError):
         chronological_split(pd.DataFrame({"Date":pd.to_datetime(["2026-01-01"]*3)}))

@@ -21,7 +21,5 @@ data/processed/**
 
 # Local outputs
 experiments/results/**
-reports/figures/**
 !experiments/results/.gitkeep
-!reports/figures/.gitkeep
 .DS_Store
