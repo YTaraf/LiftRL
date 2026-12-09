@@ -1,39 +1,28 @@
 # LiftRL
 
-LiftRL is an educational project exploring personalized strength-training progression with historical workout data, transparent baselines, and (if justified) a simple reinforcement-learning approach. It is not a medical application or a replacement for professional training guidance.
+LiftRL is an educational project for developing conservative, explainable strength-training recommendations. The current scope is the rule-based baseline for the user's current workout routine. It is not a medical application or a replacement for professional training guidance.
 
-## Project status
+## Current status
 
-The repository scaffold is in place. Work will proceed from data handling and exploratory analysis toward baselines and simulation; an RL agent is not part of this initial scaffold.
+- The private audit and working dataset cover the 34 exercises in the current routine; other historical exercises remain only in the untouched source workbook.
+- Rep targets and loading conventions are recorded in the private reviewed settings. All 34 routine exercises now have a reviewed load increment, including 2.5 lb added-load steps for Pull-Ups and Hanging Leg Raises. Those movements use 170 lb bodyweight plus any recorded external load.
+- Some plate-loaded machines have unknown starting resistance. Recorded per-side plate loads are retained without inventing a total machine load.
+- The active configuration is specific to the current routine. Held-out results are available for review; data and configuration review cases remain, so the evaluation is not evidence of real-world effectiveness.
+- Raw workout data, filtered personal records, and generated results are excluded from Git.
 
-## Repository layout
-
-```text
-data/                 Private raw and processed data; synthetic examples belong in data/sample/
-docs/                 Methodology and data documentation
-notebooks/            Exploration and preprocessing notebooks
-src/liftrl/           Reusable project code
-  data/               Loading, validation, and preprocessing
-  features/           Reusable feature generation
-  environment/        Training simulation
-  models/             Baseline and learning policies
-  evaluation/         Evaluation utilities
-  utils/              Small shared utilities
-experiments/          Configuration and local experiment outputs
-tests/                Automated tests using synthetic data
-reports/              Final write-up and generated figures
-```
-
-## Data privacy
-
-Never commit personal workout data, screenshots, or identifiable records. Keep original data under `data/raw/`, processed personal data under `data/processed/`, and use synthetic data for examples and tests. The raw source is preserved; validation and preprocessing should report issues and write separate outputs.
-
-## Development
-
-Python 3.10 or newer is the intended runtime. Install the package in editable mode when implementation and dependencies are added:
+## Setup
 
 ```bash
-python -m pip install -e .
+python3 -m pip install -e '.[notebooks,test]'
+python3 -m pytest
 ```
 
-See [the methodology](docs/methodology.md) for the staged plan and [the data dictionary](docs/data_dictionary.md) for the expected workout schema.
+## Private routine audit
+
+Keep the original workbook unchanged at `data/raw/Exercise_History.xlsx`. Regenerate the local routine-only inventory and configuration proposal with:
+
+```bash
+PYTHONPATH=src python3 -m liftrl.evaluation.exercise_config_audit
+```
+
+The outputs are written under the ignored `data/processed/exercise_config_audit/` directory. Run the routine-scoped held-out evaluation with `PYTHONPATH=src python3 -m liftrl.evaluation.evaluate_baseline`; its private outputs go to `experiments/results/`. Use [00 data exploration](notebooks/00_full_data_exploration.ipynb) for the full historical exercise list and [01 current routine review](notebooks/01_routine_data_exploration.ipynb) for your selected routine. The progression rules, data fields, and limitations are combined in [methodology](docs/methodology.md).

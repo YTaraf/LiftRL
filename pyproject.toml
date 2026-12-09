@@ -12,6 +12,7 @@ dependencies = ["pandas>=2.0", "matplotlib>=3.7", "openpyxl>=3.1"]
 
 [project.optional-dependencies]
 notebooks = ["jupyter>=1.0"]
+test = ["pytest>=7.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
