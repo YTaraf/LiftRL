@@ -6,7 +6,7 @@ The project is a research portfolio, not a validated training recommendation sys
 
 ## Dataset and preparation
 
-The public dataset, [`data/public/workout_sample.csv`](data/public/workout_sample.csv), contains 1,221 set-level rows from 61 selected workouts, with 36 exercise names represented. It is a limited sample of personal workout records, not a synthetic dataset or a representation of the full 6,092-row, 305-workout source history. Public workout IDs are remapped; dates are shifted consistently to preserve ordering and intervals. The sample retains the fields needed for analysis, including exercise, load, repetitions, warm-up status, and muscle labels. See [the sample notes](data/public/README.md).
+The public dataset, [`data/public/workout_sample.csv`](data/public/workout_sample.csv), contains 1,221 set-level rows from 61 selected workouts, with 36 exercise names represented. It is a limited sample of personal workout records, not a synthetic dataset or a representation of the full 6,092-row, 305-workout source history. Public workout IDs are remapped; dates are shifted consistently to preserve ordering and intervals. The sample retains the fields needed for analysis, including exercise, load, repetitions, warm-up status, and muscle labels. See [the sample notes](data/public/README.md) and the [per-workout summary](data/public/selected_public_workouts.csv).
 
 The original workbook is not included. It stays at `data/raw/Exercise_History.xlsx` locally and is ignored by Git. Notebooks prefer that file when present and otherwise use the public sample; the saved notebook outputs in this release were generated from the public sample. Full-history results described below are labeled separately and may not be reproduced from the smaller sample.
 

@@ -1,0 +1,62 @@
+Workout_ID,Date,rows,exercises
+10001,2020-01-01,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Hip Abductors | Machine Hip Adductors | Machine Leg Press | Machine Standing Calf Raises
+10002,2020-01-08,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10003,2020-01-13,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10004,2020-01-14,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10005,2020-01-15,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Hip Abductors | Machine Hip Adductors | Machine Leg Press | Machine Standing Calf Raises
+10006,2020-01-20,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10007,2020-01-21,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10008,2020-01-22,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10009,2020-01-24,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10010,2020-01-26,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10011,2020-01-27,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10012,2020-01-29,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10013,2020-01-30,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10014,2020-02-01,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10015,2020-02-02,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10016,2020-02-04,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10017,2020-02-05,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10018,2020-02-06,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Hip Abductors | Machine Hip Adductors | Machine Leg Press | Machine Standing Calf Raises
+10019,2020-02-08,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10020,2020-02-09,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10021,2020-02-11,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10022,2020-02-12,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10023,2020-02-13,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10024,2020-02-14,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10025,2020-02-16,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10026,2020-02-18,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10027,2020-02-19,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10028,2020-02-22,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10029,2020-02-23,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10030,2020-02-25,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10031,2020-02-26,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10032,2020-02-27,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10033,2020-02-29,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10034,2020-03-01,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10035,2020-03-03,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10036,2020-03-04,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10037,2020-03-05,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10038,2020-03-07,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10039,2020-03-08,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10040,2020-03-13,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10041,2020-03-15,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10042,2020-03-17,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10043,2020-03-18,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10044,2020-03-19,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10045,2020-03-21,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10046,2020-03-22,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10047,2020-03-24,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10048,2020-03-25,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10049,2020-03-26,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10050,2020-03-28,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10051,2020-03-29,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10052,2020-03-31,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10053,2020-04-01,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10054,2020-04-02,21,Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Kickbacks | Machine Standing Calf Raises
+10055,2020-04-04,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10056,2020-04-05,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
+10057,2020-04-07,20,Cable Lateral Raises | Cable Tricep Pushdown | Dumbbell Forearm Curls | Dumbbell Hammer Curl | Dumbbell Shoulder Press | EZ Bar Skull Crusher | Preacher Curls
+10058,2020-04-08,21,Decline Chest Press | Dumbbell Shrugs | Machine Lat Pulldown | Machine Low Rows | Machine Pec Deck | Machine Single Arm Rear Delt Fly | Smith Machine Incline Press
+10059,2020-04-09,21,Barbell Hip Thrust | Cable Crunches | Hanging Leg Raises | Machine Belt Squat | Machine Hip Abductors | Machine Hip Adductors | Machine Standing Calf Raises
+10060,2020-04-11,20,Barbell Row | Cable Bayesian Curl | Dumbbell Incline Press | Machine Cable Chest Fly | Machine Shoulder Press | Pull-Ups | Rope Overhead Tricep Extension
+10061,2020-04-12,18,Barbell Calf Raises | Barbell Squat | Dumbbell RDL | Machine Leg Extension | Weighted Back Extension | Weighted Crunches
