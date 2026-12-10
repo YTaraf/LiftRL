@@ -1,28 +1,68 @@
 # LiftRL
 
-LiftRL is an educational project for developing conservative, explainable strength-training recommendations. The current scope is the rule-based baseline for the user's current workout routine. It is not a medical application or a replacement for professional training guidance.
+LiftRL is a completed Part 1 educational research prototype for personalized workout progression. It investigates how set-level workout history can support an explainable progression baseline, whether supervised models predict recorded repetitions better than a simple persistence rule, and what tabular Q-learning does inside an explicitly assumed simulator.
 
-## Current status
+The project is a research portfolio, not a validated training recommendation system. Its data records workouts performed, not direct muscle-growth outcomes or the results of untried loads.
 
-- The private audit and working dataset cover the 34 exercises in the current routine; other historical exercises remain only in the untouched source workbook.
-- Rep targets and loading conventions are recorded in the private reviewed settings. All 34 routine exercises now have a reviewed load increment, including 2.5 lb added-load steps for Pull-Ups and Hanging Leg Raises. Those movements use 170 lb bodyweight plus any recorded external load.
-- Some plate-loaded machines have unknown starting resistance. Recorded per-side plate loads are retained without inventing a total machine load.
-- The active configuration is specific to the current routine. Held-out results are available for review; data and configuration review cases remain, so the evaluation is not evidence of real-world effectiveness.
-- Raw workout data, filtered personal records, and generated results are excluded from Git.
+## Dataset and preparation
 
-## Setup
+The public dataset, [`data/public/workout_sample.csv`](data/public/workout_sample.csv), contains 1,221 set-level rows from 61 selected workouts, with 36 exercise names represented. It is a limited sample of personal workout records, not a synthetic dataset or a representation of the full 6,092-row, 305-workout source history. Public workout IDs are remapped; dates are shifted consistently to preserve ordering and intervals. The sample retains the fields needed for analysis, including exercise, load, repetitions, warm-up status, and muscle labels. See [the sample notes](data/public/README.md).
+
+The original workbook is not included. It stays at `data/raw/Exercise_History.xlsx` locally and is ignored by Git. Notebooks prefer that file when present and otherwise use the public sample; the saved notebook outputs in this release were generated from the public sample. Full-history results described below are labeled separately and may not be reproduced from the smaller sample.
+
+The data pipeline validates the set-level schema, parses dates and numeric fields, checks duplicates and missing values, identifies inconsistent workout/set numbering, and excludes warm-ups from progression histories. It keeps exercise sessions and dates together for chronological evaluation. Per-exercise configuration records repetition targets, expected working sets, load increments, loading conventions, and history requirements. Targets are capped at 10 reps. Pull-Ups and Hanging Leg Raises use a 170 lb bodyweight component plus recorded external load.
+
+## Methods and findings
+
+### Rule-based progression baseline
+
+The baseline evaluates ordered working-set repetitions, recent history for the same exercise, and exercise-specific configuration. It returns increase, maintain, decrease, or review with a reason. Changes are bounded by configured increments; insufficient, inconsistent, or variable-weight histories receive review. The baseline is the transparent behavioral reference, not a proven hypertrophy prescription.
+
+### Supervised prediction
+
+Ridge Regression and Random Forest predict repetitions at a load that was actually used. Validation MAE selects the model; a chronological held-out test is compared with persistence, which predicts from the previous session's corresponding-set reps. On the latest full-history evaluation, persistence had **0.169 test MAE**, compared with **0.474 for Ridge** and **0.384 for Random Forest**. Feature ablation did not change the conclusion: persistence outperformed the learned models. The supervised models are retained as weak comparators, and candidate-load scores are not validated recommendations.
+
+### Q-learning experiment
+
+The RL prototype uses exercise-specific tabular Q-learning with decrease, maintain, and increase actions in a custom simulator initialized from historical sessions. Future transitions and rewards are simulated; assumed load response, drift, noise, and a short-horizon repetition-range reward drive the results. In the matched full-history simulation, mean reward was **22.49 maintain-only**, **22.34 rule baseline**, **19.73 Q-learning**, and **16.12 random**. Q-learning did not outperform maintain-only or the rule baseline. The state table had sparse coverage and convergence was not demonstrated. These scores are simulated, not workout outcomes.
+
+## Limitations
+
+- The public sample contains only 61 of 305 source workouts; per-exercise history and public-sample metrics are smaller and may differ from full-data findings.
+- Historical records show actions actually taken. They do not validate responses to untried loads or establish that a recommendation was followed.
+- RPE/RIR, pain, recovery, adherence, and direct hypertrophy outcomes are not available.
+- The supervised target is recorded reps at a known load; it is not a muscle-growth target.
+- RL findings depend on simulator and reward assumptions and are not validated for real-world recommendations.
+
+## Setup and reproduction
+
+Use Python 3.10 or newer. From the repository root:
 
 ```bash
 python3 -m pip install -e '.[notebooks,test]'
-python3 -m pytest
+PYTHONPATH=src python3 -m pytest
 ```
 
-## Private routine audit
-
-Keep the original workbook unchanged at `data/raw/Exercise_History.xlsx`. Regenerate the local routine-only inventory and configuration proposal with:
+Run the reproducible public-sample pipelines with:
 
 ```bash
-PYTHONPATH=src python3 -m liftrl.evaluation.exercise_config_audit
+PYTHONPATH=src python3 -m liftrl.evaluation.evaluate_baseline --data data/public/workout_sample.csv
+PYTHONPATH=src python3 -m liftrl.evaluation.run_supervised_ml --data data/public/workout_sample.csv
+PYTHONPATH=src python3 -m liftrl.rl.run_experiment --data data/public/workout_sample.csv
 ```
 
-The audit command requires your local workbook and `user_reviewed_settings.json`; neither is committed. Outputs stay under the ignored `data/processed/exercise_config_audit/` directory. Run the routine-scoped held-out evaluation with `PYTHONPATH=src python3 -m liftrl.evaluation.evaluate_baseline`; its personal outputs go to ignored `experiments/results/`. Use [00 data exploration](notebooks/00_full_data_exploration.ipynb) for the full historical exercise list and [01 current routine review](notebooks/01_routine_data_exploration.ipynb) for your selected routine. See [methodology](docs/methodology.md) and the [baseline validation report](docs/baseline_validation.md) for progression rules and evaluation limits.
+Run all six Jupyter notebooks from a clean kernel, in numerical order:
+
+1. [00 — Full data exploration](notebooks/00_full_data_exploration.ipynb)
+2. [01 — Current-routine exploration](notebooks/01_routine_data_exploration.ipynb)
+3. [02 — Baseline evaluation](notebooks/02_baseline_evaluation.ipynb)
+4. [03 — Supervised ML evaluation and recommendation audit](notebooks/03_ml_evaluation_and_recommendation_audit.ipynb)
+5. [04 — RL training and simulation evaluation](notebooks/04_rl_training_and_evaluation.ipynb)
+6. [05 — Part 1 model findings](notebooks/05_model_findings.ipynb)
+
+The outputs saved in the notebooks are from the limited public sample. On the owner's machine, rerunning them uses the full local workbook if present; those results will differ.
+
+## Repository notes
+
+- The owner-facing presentation guide and private release-review manifest are excluded from Git.
+- No software license is provided; the repository is public-facing research code, but reuse permissions have not been granted by a license.

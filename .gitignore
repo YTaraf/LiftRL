@@ -19,7 +19,13 @@ data/processed/**
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
+# Keep the owner-facing presentation notes local, per publication preference.
+/docs/presentation_prep_guide.md
+
 # Local outputs
 experiments/results/**
 !experiments/results/.gitkeep
 .DS_Store
+
+# Owner review manifest contains source workout identifiers and original dates.
+/data/processed/public_release_review/

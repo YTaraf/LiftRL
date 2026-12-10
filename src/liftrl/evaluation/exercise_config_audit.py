@@ -427,14 +427,23 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
     pd.DataFrame(proposal_rows).to_csv(output / "proposed_exercise_configuration.csv", index=False)
     # Keep unknown machine base resistance explicit instead of estimating it.
     starting_resistance_rows = []
+    for exercise, value in reviewed_settings.get("machine_starting_resistance_lb", {}).items():
+        convention = reviewed_settings.get("loading_conventions", {}).get(exercise, "")
+        per_side = "per-side" in convention.lower()
+        starting_resistance_rows.append({
+            "exercise": exercise,
+            "recorded_load": "added plates per side (lb)" if per_side else "machine displayed/total resistance (lb)",
+            "current_total_load_formula": (f"2 × recorded per-side load + {value:g} lb machine starting resistance"
+                                           if per_side else f"recorded total/displayed load; starting resistance {value:g} lb"),
+            "machine_starting_resistance_lb": value,
+            "status": "user-confirmed",
+        })
     for exercise, convention in reviewed_conventions.items():
         if "unknown machine starting resistance" in convention:
             starting_resistance_rows.append({
-                "exercise": exercise,
-                "recorded_load": "added plates per side (lb)",
+                "exercise": exercise, "recorded_load": "added plates per side (lb)",
                 "current_total_load_formula": "2 × recorded per-side load + machine starting resistance",
-                "machine_starting_resistance_lb": None,
-                "status": "unknown; may be updated when identified",
+                "machine_starting_resistance_lb": None, "status": "unknown; may be updated when identified",
             })
     starting_resistance = pd.DataFrame(starting_resistance_rows)
     starting_resistance.to_csv(output / "machine_starting_resistance_needed.csv", index=False)

@@ -1,0 +1,1222 @@
+Workout_ID,Date,Muscle_Group,Exercise,Primary_Muscle,Secondary_Muscle,Primary_Muscle_Cluster,Set_Number,Weight,Reps,Is_Warmup
+10001,2020-01-01,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,295.0,9,No
+10001,2020-01-01,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,295.0,7,No
+10001,2020-01-01,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,295.0,6,No
+10001,2020-01-01,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10001,2020-01-01,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,8,No
+10001,2020-01-01,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10001,2020-01-01,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10001,2020-01-01,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10001,2020-01-01,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10001,2020-01-01,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10001,2020-01-01,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10001,2020-01-01,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10001,2020-01-01,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,9,No
+10001,2020-01-01,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10001,2020-01-01,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,6,No
+10001,2020-01-01,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,205.0,9,No
+10001,2020-01-01,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,205.0,7,No
+10001,2020-01-01,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,205.0,6,No
+10001,2020-01-01,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,170.0,10,No
+10001,2020-01-01,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,170.0,10,No
+10001,2020-01-01,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,170.0,8,No
+10002,2020-01-08,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,295.0,10,No
+10002,2020-01-08,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,295.0,7,No
+10002,2020-01-08,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,295.0,5,No
+10002,2020-01-08,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10002,2020-01-08,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,10,No
+10002,2020-01-08,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10002,2020-01-08,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10002,2020-01-08,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10002,2020-01-08,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10002,2020-01-08,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10002,2020-01-08,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,115.0,7,No
+10002,2020-01-08,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,115.0,7,No
+10002,2020-01-08,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10002,2020-01-08,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10002,2020-01-08,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10002,2020-01-08,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10002,2020-01-08,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,9,No
+10002,2020-01-08,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,6,No
+10002,2020-01-08,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,170.0,10,No
+10002,2020-01-08,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,170.0,9,No
+10002,2020-01-08,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,170.0,7,No
+10003,2020-01-13,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,22.0,10,No
+10003,2020-01-13,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,22.0,7,No
+10003,2020-01-13,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,22.0,6,No
+10003,2020-01-13,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10003,2020-01-13,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,8,No
+10003,2020-01-13,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,6,No
+10003,2020-01-13,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,30.0,10,No
+10003,2020-01-13,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,30.0,8,No
+10003,2020-01-13,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,8,No
+10003,2020-01-13,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,7,No
+10003,2020-01-13,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10003,2020-01-13,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10003,2020-01-13,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,6,No
+10003,2020-01-13,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10003,2020-01-13,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10003,2020-01-13,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,6,No
+10003,2020-01-13,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,5,No
+10003,2020-01-13,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,90.0,9,No
+10003,2020-01-13,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,90.0,7,No
+10003,2020-01-13,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,90.0,6,No
+10004,2020-01-14,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,8,No
+10004,2020-01-14,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,7,No
+10004,2020-01-14,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,5,No
+10004,2020-01-14,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,60.0,10,No
+10004,2020-01-14,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,60.0,9,No
+10004,2020-01-14,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,60.0,8,No
+10004,2020-01-14,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10004,2020-01-14,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,7,No
+10004,2020-01-14,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,5,No
+10004,2020-01-14,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,110.0,9,No
+10004,2020-01-14,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,110.0,7,No
+10004,2020-01-14,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,110.0,6,No
+10004,2020-01-14,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,170.0,9,No
+10004,2020-01-14,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,170.0,8,No
+10004,2020-01-14,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,170.0,6,No
+10004,2020-01-14,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,9,No
+10004,2020-01-14,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,8,No
+10004,2020-01-14,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10004,2020-01-14,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10004,2020-01-14,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10004,2020-01-14,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,3,No
+10005,2020-01-15,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,295.0,10,No
+10005,2020-01-15,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,295.0,8,No
+10005,2020-01-15,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,295.0,6,No
+10005,2020-01-15,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10005,2020-01-15,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,9,No
+10005,2020-01-15,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10005,2020-01-15,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10005,2020-01-15,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10005,2020-01-15,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10005,2020-01-15,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10005,2020-01-15,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10005,2020-01-15,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10005,2020-01-15,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10005,2020-01-15,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,9,No
+10005,2020-01-15,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,6,No
+10005,2020-01-15,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,205.0,9,No
+10005,2020-01-15,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,205.0,7,No
+10005,2020-01-15,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,205.0,6,No
+10005,2020-01-15,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,170.0,10,No
+10005,2020-01-15,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,170.0,10,No
+10005,2020-01-15,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,170.0,8,No
+10006,2020-01-20,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,22.0,10,No
+10006,2020-01-20,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,22.0,8,No
+10006,2020-01-20,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,22.0,7,No
+10006,2020-01-20,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10006,2020-01-20,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,8,No
+10006,2020-01-20,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,6,No
+10006,2020-01-20,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,30.0,10,No
+10006,2020-01-20,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,30.0,8,No
+10006,2020-01-20,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10006,2020-01-20,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,8,No
+10006,2020-01-20,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10006,2020-01-20,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10006,2020-01-20,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,6,No
+10006,2020-01-20,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10006,2020-01-20,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10006,2020-01-20,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,6,No
+10006,2020-01-20,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,5,No
+10006,2020-01-20,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,90.0,9,No
+10006,2020-01-20,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,90.0,7,No
+10006,2020-01-20,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,90.0,6,No
+10007,2020-01-21,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,8,No
+10007,2020-01-21,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,7,No
+10007,2020-01-21,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,5,No
+10007,2020-01-21,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,60.0,10,No
+10007,2020-01-21,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,60.0,8,No
+10007,2020-01-21,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,60.0,8,No
+10007,2020-01-21,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10007,2020-01-21,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,6,No
+10007,2020-01-21,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,5,No
+10007,2020-01-21,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,9,No
+10007,2020-01-21,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,7,No
+10007,2020-01-21,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,6,No
+10007,2020-01-21,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,170.0,9,No
+10007,2020-01-21,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,170.0,8,No
+10007,2020-01-21,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,170.0,6,No
+10007,2020-01-21,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10007,2020-01-21,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10007,2020-01-21,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10007,2020-01-21,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10007,2020-01-21,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10007,2020-01-21,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,4,No
+10008,2020-01-22,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,295.0,10,No
+10008,2020-01-22,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,295.0,8,No
+10008,2020-01-22,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,295.0,7,No
+10008,2020-01-22,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10008,2020-01-22,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,9,No
+10008,2020-01-22,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10008,2020-01-22,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10008,2020-01-22,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10008,2020-01-22,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10008,2020-01-22,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10008,2020-01-22,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,115.0,7,No
+10008,2020-01-22,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,115.0,6,No
+10008,2020-01-22,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10008,2020-01-22,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10008,2020-01-22,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10008,2020-01-22,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10008,2020-01-22,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,9,No
+10008,2020-01-22,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,7,No
+10008,2020-01-22,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10008,2020-01-22,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,9,No
+10008,2020-01-22,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10009,2020-01-24,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10009,2020-01-24,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10009,2020-01-24,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,27.0,10,No
+10009,2020-01-24,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,27.0,8,No
+10009,2020-01-24,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,27.0,8,No
+10009,2020-01-24,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10009,2020-01-24,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,85.0,7,No
+10009,2020-01-24,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,85.0,6,No
+10009,2020-01-24,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,80.0,10,No
+10009,2020-01-24,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,80.0,9,No
+10009,2020-01-24,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,80.0,7,No
+10009,2020-01-24,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,90.0,9,No
+10009,2020-01-24,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,90.0,7,No
+10009,2020-01-24,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,90.0,6,No
+10009,2020-01-24,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10009,2020-01-24,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10009,2020-01-24,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10009,2020-01-24,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,9,No
+10009,2020-01-24,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,7,No
+10009,2020-01-24,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10010,2020-01-26,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,110.0,10,No
+10010,2020-01-26,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,110.0,9,No
+10010,2020-01-26,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,110.0,9,No
+10010,2020-01-26,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10010,2020-01-26,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,110.0,8,No
+10010,2020-01-26,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,110.0,6,No
+10010,2020-01-26,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,80.0,9,No
+10010,2020-01-26,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,80.0,7,No
+10010,2020-01-26,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,80.0,6,No
+10010,2020-01-26,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,185.0,9,No
+10010,2020-01-26,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,185.0,8,No
+10010,2020-01-26,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,185.0,7,No
+10010,2020-01-26,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10010,2020-01-26,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10010,2020-01-26,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10010,2020-01-26,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,35.0,10,No
+10010,2020-01-26,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,35.0,8,No
+10010,2020-01-26,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,35.0,7,No
+10011,2020-01-27,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,22.0,10,No
+10011,2020-01-27,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,22.0,9,No
+10011,2020-01-27,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,22.0,8,No
+10011,2020-01-27,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,8,No
+10011,2020-01-27,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,7,No
+10011,2020-01-27,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,5,No
+10011,2020-01-27,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,8,No
+10011,2020-01-27,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,7,No
+10011,2020-01-27,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10011,2020-01-27,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10011,2020-01-27,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10011,2020-01-27,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10011,2020-01-27,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,6,No
+10011,2020-01-27,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10011,2020-01-27,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10011,2020-01-27,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10011,2020-01-27,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10011,2020-01-27,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,90.0,10,No
+10011,2020-01-27,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,90.0,8,No
+10011,2020-01-27,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,90.0,6,No
+10012,2020-01-29,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,9,No
+10012,2020-01-29,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,7,No
+10012,2020-01-29,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,6,No
+10012,2020-01-29,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,60.0,10,No
+10012,2020-01-29,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,60.0,9,No
+10012,2020-01-29,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,60.0,8,No
+10012,2020-01-29,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10012,2020-01-29,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,7,No
+10012,2020-01-29,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10012,2020-01-29,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,10,No
+10012,2020-01-29,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,9,No
+10012,2020-01-29,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,6,No
+10012,2020-01-29,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,170.0,10,No
+10012,2020-01-29,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,170.0,8,No
+10012,2020-01-29,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,170.0,6,No
+10012,2020-01-29,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10012,2020-01-29,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10012,2020-01-29,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10012,2020-01-29,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10012,2020-01-29,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10012,2020-01-29,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,4,No
+10013,2020-01-30,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,315.0,10,No
+10013,2020-01-30,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,315.0,7,No
+10013,2020-01-30,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,315.0,5,No
+10013,2020-01-30,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10013,2020-01-30,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,9,No
+10013,2020-01-30,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10013,2020-01-30,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10013,2020-01-30,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10013,2020-01-30,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10013,2020-01-30,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10013,2020-01-30,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,115.0,7,No
+10013,2020-01-30,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,115.0,7,No
+10013,2020-01-30,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10013,2020-01-30,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10013,2020-01-30,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10013,2020-01-30,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10013,2020-01-30,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10013,2020-01-30,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,7,No
+10013,2020-01-30,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10013,2020-01-30,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,10,No
+10013,2020-01-30,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10014,2020-02-01,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10014,2020-02-01,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10014,2020-02-01,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,27.0,10,No
+10014,2020-02-01,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,27.0,8,No
+10014,2020-02-01,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,27.0,8,No
+10014,2020-02-01,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10014,2020-02-01,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,85.0,8,No
+10014,2020-02-01,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,85.0,6,No
+10014,2020-02-01,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,80.0,10,No
+10014,2020-02-01,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,80.0,9,No
+10014,2020-02-01,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,80.0,7,No
+10014,2020-02-01,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,8,No
+10014,2020-02-01,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10014,2020-02-01,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10014,2020-02-01,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10014,2020-02-01,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10014,2020-02-01,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10014,2020-02-01,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,9,No
+10014,2020-02-01,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,7,No
+10014,2020-02-01,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10015,2020-02-02,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10015,2020-02-02,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,9,No
+10015,2020-02-02,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,7,No
+10015,2020-02-02,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10015,2020-02-02,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,6,No
+10015,2020-02-02,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10015,2020-02-02,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,80.0,9,No
+10015,2020-02-02,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,80.0,7,No
+10015,2020-02-02,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,80.0,6,No
+10015,2020-02-02,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,185.0,9,No
+10015,2020-02-02,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,185.0,8,No
+10015,2020-02-02,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,185.0,7,No
+10015,2020-02-02,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10015,2020-02-02,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10015,2020-02-02,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10015,2020-02-02,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,35.0,10,No
+10015,2020-02-02,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,35.0,8,No
+10015,2020-02-02,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,35.0,7,No
+10016,2020-02-04,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,22.0,10,No
+10016,2020-02-04,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,22.0,9,No
+10016,2020-02-04,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,22.0,8,No
+10016,2020-02-04,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,8,No
+10016,2020-02-04,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,7,No
+10016,2020-02-04,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,5,No
+10016,2020-02-04,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,8,No
+10016,2020-02-04,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,7,No
+10016,2020-02-04,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10016,2020-02-04,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10016,2020-02-04,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10016,2020-02-04,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10016,2020-02-04,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,6,No
+10016,2020-02-04,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10016,2020-02-04,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10016,2020-02-04,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10016,2020-02-04,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10016,2020-02-04,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,90.0,10,No
+10016,2020-02-04,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,90.0,9,No
+10016,2020-02-04,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,90.0,6,No
+10017,2020-02-05,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,9,No
+10017,2020-02-05,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,7,No
+10017,2020-02-05,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,6,No
+10017,2020-02-05,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,60.0,10,No
+10017,2020-02-05,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,60.0,9,No
+10017,2020-02-05,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,60.0,8,No
+10017,2020-02-05,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10017,2020-02-05,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,7,No
+10017,2020-02-05,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10017,2020-02-05,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,10,No
+10017,2020-02-05,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,9,No
+10017,2020-02-05,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,6,No
+10017,2020-02-05,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,170.0,10,No
+10017,2020-02-05,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,170.0,8,No
+10017,2020-02-05,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,170.0,6,No
+10017,2020-02-05,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10017,2020-02-05,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10017,2020-02-05,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10017,2020-02-05,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10017,2020-02-05,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10017,2020-02-05,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10018,2020-02-06,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,315.0,10,No
+10018,2020-02-06,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,315.0,7,No
+10018,2020-02-06,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,315.0,5,No
+10018,2020-02-06,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10018,2020-02-06,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,9,No
+10018,2020-02-06,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10018,2020-02-06,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10018,2020-02-06,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10018,2020-02-06,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10018,2020-02-06,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10018,2020-02-06,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10018,2020-02-06,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10018,2020-02-06,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10018,2020-02-06,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10018,2020-02-06,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,7,No
+10018,2020-02-06,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,135.0,10,Yes
+10018,2020-02-06,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,205.0,8,No
+10018,2020-02-06,Glutes and Abs,Machine Leg Press,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,205.0,8,No
+10018,2020-02-06,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10018,2020-02-06,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,8,No
+10018,2020-02-06,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,7,No
+10019,2020-02-08,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10019,2020-02-08,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10019,2020-02-08,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,27.0,10,No
+10019,2020-02-08,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,27.0,8,No
+10019,2020-02-08,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,27.0,8,No
+10019,2020-02-08,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10019,2020-02-08,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,85.0,9,No
+10019,2020-02-08,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,85.0,7,No
+10019,2020-02-08,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,80.0,10,No
+10019,2020-02-08,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,80.0,9,No
+10019,2020-02-08,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,80.0,7,No
+10019,2020-02-08,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,8,No
+10019,2020-02-08,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10019,2020-02-08,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10019,2020-02-08,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10019,2020-02-08,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10019,2020-02-08,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10019,2020-02-08,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,9,No
+10019,2020-02-08,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,7,No
+10019,2020-02-08,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10020,2020-02-09,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10020,2020-02-09,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,9,No
+10020,2020-02-09,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,7,No
+10020,2020-02-09,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10020,2020-02-09,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,6,No
+10020,2020-02-09,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10020,2020-02-09,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,80.0,9,No
+10020,2020-02-09,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,80.0,7,No
+10020,2020-02-09,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,80.0,6,No
+10020,2020-02-09,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,185.0,10,No
+10020,2020-02-09,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,185.0,8,No
+10020,2020-02-09,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,185.0,7,No
+10020,2020-02-09,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10020,2020-02-09,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10020,2020-02-09,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10020,2020-02-09,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10020,2020-02-09,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10020,2020-02-09,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10021,2020-02-11,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,22.0,10,No
+10021,2020-02-11,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,22.0,9,No
+10021,2020-02-11,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,22.0,8,No
+10021,2020-02-11,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,8,No
+10021,2020-02-11,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,7,No
+10021,2020-02-11,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,6,No
+10021,2020-02-11,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,9,No
+10021,2020-02-11,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,7,No
+10021,2020-02-11,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10021,2020-02-11,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10021,2020-02-11,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10021,2020-02-11,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10021,2020-02-11,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,6,No
+10021,2020-02-11,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10021,2020-02-11,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10021,2020-02-11,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10021,2020-02-11,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10021,2020-02-11,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,90.0,10,No
+10021,2020-02-11,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,90.0,9,No
+10021,2020-02-11,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,90.0,6,No
+10022,2020-02-12,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,9,No
+10022,2020-02-12,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,7,No
+10022,2020-02-12,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,6,No
+10022,2020-02-12,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,60.0,10,No
+10022,2020-02-12,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,60.0,9,No
+10022,2020-02-12,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,60.0,8,No
+10022,2020-02-12,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10022,2020-02-12,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,8,No
+10022,2020-02-12,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10022,2020-02-12,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,10,No
+10022,2020-02-12,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,9,No
+10022,2020-02-12,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,7,No
+10022,2020-02-12,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,170.0,10,No
+10022,2020-02-12,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,170.0,8,No
+10022,2020-02-12,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,170.0,6,No
+10022,2020-02-12,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10022,2020-02-12,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10022,2020-02-12,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10022,2020-02-12,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10022,2020-02-12,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10022,2020-02-12,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10023,2020-02-13,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,315.0,10,No
+10023,2020-02-13,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,315.0,8,No
+10023,2020-02-13,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,315.0,6,No
+10023,2020-02-13,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10023,2020-02-13,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,9,No
+10023,2020-02-13,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10023,2020-02-13,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10023,2020-02-13,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10023,2020-02-13,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10023,2020-02-13,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10023,2020-02-13,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,115.0,7,No
+10023,2020-02-13,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,115.0,7,No
+10023,2020-02-13,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10023,2020-02-13,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10023,2020-02-13,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10023,2020-02-13,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10023,2020-02-13,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10023,2020-02-13,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,7,No
+10023,2020-02-13,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10023,2020-02-13,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,9,No
+10023,2020-02-13,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10024,2020-02-14,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10024,2020-02-14,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10024,2020-02-14,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,27.0,10,No
+10024,2020-02-14,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,27.0,8,No
+10024,2020-02-14,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,27.0,8,No
+10024,2020-02-14,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10024,2020-02-14,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,85.0,9,No
+10024,2020-02-14,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,85.0,7,No
+10024,2020-02-14,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,80.0,8,No
+10024,2020-02-14,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,80.0,8,No
+10024,2020-02-14,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,80.0,7,No
+10024,2020-02-14,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,8,No
+10024,2020-02-14,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10024,2020-02-14,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10024,2020-02-14,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10024,2020-02-14,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10024,2020-02-14,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10024,2020-02-14,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,9,No
+10024,2020-02-14,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,7,No
+10024,2020-02-14,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10025,2020-02-16,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10025,2020-02-16,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,9,No
+10025,2020-02-16,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,7,No
+10025,2020-02-16,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10025,2020-02-16,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,6,No
+10025,2020-02-16,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10025,2020-02-16,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,80.0,9,No
+10025,2020-02-16,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,80.0,7,No
+10025,2020-02-16,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,80.0,6,No
+10025,2020-02-16,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,185.0,10,No
+10025,2020-02-16,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,185.0,8,No
+10025,2020-02-16,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,185.0,7,No
+10025,2020-02-16,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10025,2020-02-16,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10025,2020-02-16,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10025,2020-02-16,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10025,2020-02-16,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10025,2020-02-16,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10026,2020-02-18,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,27.5,9,No
+10026,2020-02-18,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,22.0,8,No
+10026,2020-02-18,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,22.0,7,No
+10026,2020-02-18,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10026,2020-02-18,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,8,No
+10026,2020-02-18,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,7,No
+10026,2020-02-18,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,9,No
+10026,2020-02-18,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,7,No
+10026,2020-02-18,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10026,2020-02-18,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10026,2020-02-18,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10026,2020-02-18,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10026,2020-02-18,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,7,No
+10026,2020-02-18,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10026,2020-02-18,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10026,2020-02-18,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10026,2020-02-18,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10026,2020-02-18,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,95.0,10,No
+10026,2020-02-18,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,95.0,8,No
+10026,2020-02-18,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,95.0,6,No
+10027,2020-02-19,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,10,No
+10027,2020-02-19,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,7,No
+10027,2020-02-19,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,7,No
+10027,2020-02-19,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,60.0,10,No
+10027,2020-02-19,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,60.0,9,No
+10027,2020-02-19,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,60.0,8,No
+10027,2020-02-19,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10027,2020-02-19,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,8,No
+10027,2020-02-19,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10027,2020-02-19,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,10,No
+10027,2020-02-19,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,9,No
+10027,2020-02-19,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,7,No
+10027,2020-02-19,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,175.0,10,No
+10027,2020-02-19,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,170.0,8,No
+10027,2020-02-19,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,170.0,6,No
+10027,2020-02-19,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10027,2020-02-19,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10027,2020-02-19,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10027,2020-02-19,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10027,2020-02-19,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10027,2020-02-19,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10028,2020-02-22,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10028,2020-02-22,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10028,2020-02-22,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,27.0,10,No
+10028,2020-02-22,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,27.0,8,No
+10028,2020-02-22,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,27.0,8,No
+10028,2020-02-22,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10028,2020-02-22,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,85.0,9,No
+10028,2020-02-22,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,85.0,6,No
+10028,2020-02-22,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,80.0,10,No
+10028,2020-02-22,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,80.0,9,No
+10028,2020-02-22,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,80.0,8,No
+10028,2020-02-22,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,8,No
+10028,2020-02-22,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10028,2020-02-22,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10028,2020-02-22,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10028,2020-02-22,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10028,2020-02-22,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10028,2020-02-22,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,10,No
+10028,2020-02-22,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,8,No
+10028,2020-02-22,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10029,2020-02-23,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10029,2020-02-23,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,9,No
+10029,2020-02-23,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,7,No
+10029,2020-02-23,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10029,2020-02-23,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,7,No
+10029,2020-02-23,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10029,2020-02-23,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,80.0,10,No
+10029,2020-02-23,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,80.0,7,No
+10029,2020-02-23,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,80.0,6,No
+10029,2020-02-23,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,185.0,10,No
+10029,2020-02-23,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,185.0,8,No
+10029,2020-02-23,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,185.0,7,No
+10029,2020-02-23,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10029,2020-02-23,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10029,2020-02-23,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10029,2020-02-23,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10029,2020-02-23,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10029,2020-02-23,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10030,2020-02-25,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,27.5,9,No
+10030,2020-02-25,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,27.5,8,No
+10030,2020-02-25,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,27.5,7,No
+10030,2020-02-25,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10030,2020-02-25,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,8,No
+10030,2020-02-25,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,7,No
+10030,2020-02-25,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,10,No
+10030,2020-02-25,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,8,No
+10030,2020-02-25,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10030,2020-02-25,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10030,2020-02-25,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10030,2020-02-25,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10030,2020-02-25,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,7,No
+10030,2020-02-25,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10030,2020-02-25,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10030,2020-02-25,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10030,2020-02-25,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10030,2020-02-25,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,95.0,10,No
+10030,2020-02-25,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,95.0,8,No
+10030,2020-02-25,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,95.0,7,No
+10031,2020-02-26,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,10,No
+10031,2020-02-26,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,7,No
+10031,2020-02-26,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,7,No
+10031,2020-02-26,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,65.0,10,No
+10031,2020-02-26,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,65.0,8,No
+10031,2020-02-26,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,65.0,7,No
+10031,2020-02-26,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10031,2020-02-26,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,8,No
+10031,2020-02-26,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10031,2020-02-26,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,10,No
+10031,2020-02-26,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,8,No
+10031,2020-02-26,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,7,No
+10031,2020-02-26,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,175.0,10,No
+10031,2020-02-26,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,170.0,8,No
+10031,2020-02-26,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,170.0,6,No
+10031,2020-02-26,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10031,2020-02-26,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10031,2020-02-26,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10031,2020-02-26,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10031,2020-02-26,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10031,2020-02-26,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10032,2020-02-27,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,315.0,10,No
+10032,2020-02-27,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,315.0,8,No
+10032,2020-02-27,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,315.0,7,No
+10032,2020-02-27,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10032,2020-02-27,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,9,No
+10032,2020-02-27,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10032,2020-02-27,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10032,2020-02-27,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10032,2020-02-27,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10032,2020-02-27,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10032,2020-02-27,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,115.0,9,No
+10032,2020-02-27,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,115.0,7,No
+10032,2020-02-27,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10032,2020-02-27,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10032,2020-02-27,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10032,2020-02-27,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10032,2020-02-27,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10032,2020-02-27,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,7,No
+10032,2020-02-27,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10032,2020-02-27,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,9,No
+10032,2020-02-27,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10033,2020-02-29,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10033,2020-02-29,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10033,2020-02-29,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,27.0,10,No
+10033,2020-02-29,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,27.0,8,No
+10033,2020-02-29,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,27.0,8,No
+10033,2020-02-29,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10033,2020-02-29,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,85.0,9,No
+10033,2020-02-29,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,85.0,6,No
+10033,2020-02-29,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,80.0,10,No
+10033,2020-02-29,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,80.0,9,No
+10033,2020-02-29,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,80.0,8,No
+10033,2020-02-29,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,9,No
+10033,2020-02-29,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10033,2020-02-29,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10033,2020-02-29,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10033,2020-02-29,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10033,2020-02-29,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10033,2020-02-29,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,10,No
+10033,2020-02-29,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,8,No
+10033,2020-02-29,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10034,2020-03-01,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10034,2020-03-01,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,9,No
+10034,2020-03-01,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,7,No
+10034,2020-03-01,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10034,2020-03-01,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,7,No
+10034,2020-03-01,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10034,2020-03-01,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,85.0,10,No
+10034,2020-03-01,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,85.0,7,No
+10034,2020-03-01,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,85.0,6,No
+10034,2020-03-01,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,185.0,10,No
+10034,2020-03-01,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,185.0,8,No
+10034,2020-03-01,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,185.0,7,No
+10034,2020-03-01,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10034,2020-03-01,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10034,2020-03-01,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10034,2020-03-01,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10034,2020-03-01,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10034,2020-03-01,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10035,2020-03-03,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,27.5,9,No
+10035,2020-03-03,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,27.5,8,No
+10035,2020-03-03,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,27.5,7,No
+10035,2020-03-03,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10035,2020-03-03,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,8,No
+10035,2020-03-03,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,7,No
+10035,2020-03-03,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,10,No
+10035,2020-03-03,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,8,No
+10035,2020-03-03,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10035,2020-03-03,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10035,2020-03-03,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10035,2020-03-03,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10035,2020-03-03,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,7,No
+10035,2020-03-03,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10035,2020-03-03,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10035,2020-03-03,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10035,2020-03-03,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10035,2020-03-03,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,95.0,10,No
+10035,2020-03-03,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,95.0,8,No
+10035,2020-03-03,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,95.0,7,No
+10036,2020-03-04,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,10,No
+10036,2020-03-04,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,8,No
+10036,2020-03-04,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,7,No
+10036,2020-03-04,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,65.0,10,No
+10036,2020-03-04,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,65.0,8,No
+10036,2020-03-04,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,65.0,7,No
+10036,2020-03-04,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10036,2020-03-04,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,8,No
+10036,2020-03-04,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10036,2020-03-04,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,10,No
+10036,2020-03-04,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,8,No
+10036,2020-03-04,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,7,No
+10036,2020-03-04,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,175.0,10,No
+10036,2020-03-04,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,175.0,8,No
+10036,2020-03-04,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,175.0,6,No
+10036,2020-03-04,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10036,2020-03-04,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10036,2020-03-04,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10036,2020-03-04,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10036,2020-03-04,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10036,2020-03-04,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,4,No
+10037,2020-03-05,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,315.0,10,No
+10037,2020-03-05,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,315.0,8,No
+10037,2020-03-05,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,315.0,6,No
+10037,2020-03-05,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10037,2020-03-05,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,9,No
+10037,2020-03-05,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10037,2020-03-05,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10037,2020-03-05,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10037,2020-03-05,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10037,2020-03-05,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10037,2020-03-05,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,125.0,9,No
+10037,2020-03-05,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,135.0,7,No
+10037,2020-03-05,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10037,2020-03-05,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10037,2020-03-05,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10037,2020-03-05,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10037,2020-03-05,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10037,2020-03-05,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,6,No
+10037,2020-03-05,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10037,2020-03-05,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,9,No
+10037,2020-03-05,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10038,2020-03-07,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10038,2020-03-07,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10038,2020-03-07,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,27.0,10,No
+10038,2020-03-07,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,27.0,8,No
+10038,2020-03-07,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,27.0,7,No
+10038,2020-03-07,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10038,2020-03-07,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,90.0,6,No
+10038,2020-03-07,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10038,2020-03-07,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,80.0,10,No
+10038,2020-03-07,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,80.0,9,No
+10038,2020-03-07,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,80.0,7,No
+10038,2020-03-07,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,9,No
+10038,2020-03-07,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10038,2020-03-07,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10038,2020-03-07,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10038,2020-03-07,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10038,2020-03-07,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10038,2020-03-07,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,10,No
+10038,2020-03-07,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,8,No
+10038,2020-03-07,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10039,2020-03-08,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10039,2020-03-08,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,9,No
+10039,2020-03-08,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,8,No
+10039,2020-03-08,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10039,2020-03-08,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,7,No
+10039,2020-03-08,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,6,No
+10039,2020-03-08,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,85.0,9,No
+10039,2020-03-08,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,85.0,7,No
+10039,2020-03-08,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,85.0,6,No
+10039,2020-03-08,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,190.0,9,No
+10039,2020-03-08,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,190.0,8,No
+10039,2020-03-08,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,190.0,7,No
+10039,2020-03-08,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10039,2020-03-08,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10039,2020-03-08,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10039,2020-03-08,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10039,2020-03-08,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10039,2020-03-08,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10040,2020-03-13,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10040,2020-03-13,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10040,2020-03-13,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,30.0,10,No
+10040,2020-03-13,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,30.0,8,No
+10040,2020-03-13,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,30.0,7,No
+10040,2020-03-13,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10040,2020-03-13,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,90.0,6,No
+10040,2020-03-13,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10040,2020-03-13,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,90.0,10,No
+10040,2020-03-13,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,90.0,8,No
+10040,2020-03-13,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,90.0,7,No
+10040,2020-03-13,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,9,No
+10040,2020-03-13,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,6,No
+10040,2020-03-13,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10040,2020-03-13,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10040,2020-03-13,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10040,2020-03-13,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10040,2020-03-13,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,10,No
+10040,2020-03-13,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,8,No
+10040,2020-03-13,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10041,2020-03-15,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10041,2020-03-15,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,8,No
+10041,2020-03-15,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,8,No
+10041,2020-03-15,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10041,2020-03-15,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,7,No
+10041,2020-03-15,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10041,2020-03-15,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,85.0,9,No
+10041,2020-03-15,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,85.0,7,No
+10041,2020-03-15,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,85.0,6,No
+10041,2020-03-15,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,190.0,9,No
+10041,2020-03-15,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,190.0,8,No
+10041,2020-03-15,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,190.0,7,No
+10041,2020-03-15,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10041,2020-03-15,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10041,2020-03-15,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10041,2020-03-15,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10041,2020-03-15,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10041,2020-03-15,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10042,2020-03-17,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,27.5,9,No
+10042,2020-03-17,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,27.5,8,No
+10042,2020-03-17,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,27.5,7,No
+10042,2020-03-17,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10042,2020-03-17,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,8,No
+10042,2020-03-17,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,7,No
+10042,2020-03-17,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,9,No
+10042,2020-03-17,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,6,No
+10042,2020-03-17,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10042,2020-03-17,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10042,2020-03-17,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10042,2020-03-17,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10042,2020-03-17,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,5,No
+10042,2020-03-17,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10042,2020-03-17,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10042,2020-03-17,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10042,2020-03-17,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10042,2020-03-17,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,95.0,10,No
+10042,2020-03-17,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,95.0,8,No
+10042,2020-03-17,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,95.0,6,No
+10043,2020-03-18,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,10,No
+10043,2020-03-18,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,8,No
+10043,2020-03-18,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,7,No
+10043,2020-03-18,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,65.0,10,No
+10043,2020-03-18,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,65.0,8,No
+10043,2020-03-18,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,65.0,7,No
+10043,2020-03-18,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10043,2020-03-18,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,8,No
+10043,2020-03-18,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10043,2020-03-18,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,9,No
+10043,2020-03-18,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,8,No
+10043,2020-03-18,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,7,No
+10043,2020-03-18,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,175.0,10,No
+10043,2020-03-18,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,175.0,8,No
+10043,2020-03-18,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,175.0,6,No
+10043,2020-03-18,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10043,2020-03-18,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10043,2020-03-18,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10043,2020-03-18,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10043,2020-03-18,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10043,2020-03-18,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10044,2020-03-19,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,315.0,10,No
+10044,2020-03-19,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,315.0,8,No
+10044,2020-03-19,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,315.0,6,No
+10044,2020-03-19,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10044,2020-03-19,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,9,No
+10044,2020-03-19,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10044,2020-03-19,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10044,2020-03-19,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10044,2020-03-19,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10044,2020-03-19,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10044,2020-03-19,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,125.0,9,No
+10044,2020-03-19,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,135.0,7,No
+10044,2020-03-19,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10044,2020-03-19,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10044,2020-03-19,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10044,2020-03-19,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10044,2020-03-19,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10044,2020-03-19,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,6,No
+10044,2020-03-19,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10044,2020-03-19,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,9,No
+10044,2020-03-19,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10045,2020-03-21,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10045,2020-03-21,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10045,2020-03-21,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,30.0,10,No
+10045,2020-03-21,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,30.0,8,No
+10045,2020-03-21,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,30.0,7,No
+10045,2020-03-21,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10045,2020-03-21,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,90.0,6,No
+10045,2020-03-21,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10045,2020-03-21,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,90.0,10,No
+10045,2020-03-21,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,90.0,7,No
+10045,2020-03-21,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,90.0,6,No
+10045,2020-03-21,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,9,No
+10045,2020-03-21,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,6,No
+10045,2020-03-21,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,5,No
+10045,2020-03-21,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10045,2020-03-21,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10045,2020-03-21,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10045,2020-03-21,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,10,No
+10045,2020-03-21,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,8,No
+10045,2020-03-21,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10046,2020-03-22,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10046,2020-03-22,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,8,No
+10046,2020-03-22,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,7,No
+10046,2020-03-22,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10046,2020-03-22,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,7,No
+10046,2020-03-22,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10046,2020-03-22,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,85.0,9,No
+10046,2020-03-22,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,85.0,7,No
+10046,2020-03-22,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,85.0,6,No
+10046,2020-03-22,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,190.0,10,No
+10046,2020-03-22,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,190.0,8,No
+10046,2020-03-22,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,190.0,7,No
+10046,2020-03-22,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10046,2020-03-22,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10046,2020-03-22,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10046,2020-03-22,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10046,2020-03-22,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10046,2020-03-22,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10047,2020-03-24,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,27.5,9,No
+10047,2020-03-24,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,27.5,8,No
+10047,2020-03-24,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,27.5,7,No
+10047,2020-03-24,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10047,2020-03-24,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,8,No
+10047,2020-03-24,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,7,No
+10047,2020-03-24,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,9,No
+10047,2020-03-24,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,7,No
+10047,2020-03-24,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10047,2020-03-24,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10047,2020-03-24,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10047,2020-03-24,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10047,2020-03-24,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,7,No
+10047,2020-03-24,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10047,2020-03-24,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10047,2020-03-24,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10047,2020-03-24,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10047,2020-03-24,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,95.0,10,No
+10047,2020-03-24,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,95.0,8,No
+10047,2020-03-24,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,95.0,6,No
+10048,2020-03-25,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,10,No
+10048,2020-03-25,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,8,No
+10048,2020-03-25,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,7,No
+10048,2020-03-25,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,65.0,10,No
+10048,2020-03-25,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,65.0,8,No
+10048,2020-03-25,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,65.0,7,No
+10048,2020-03-25,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10048,2020-03-25,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,8,No
+10048,2020-03-25,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10048,2020-03-25,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,9,No
+10048,2020-03-25,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,8,No
+10048,2020-03-25,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,7,No
+10048,2020-03-25,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,175.0,10,No
+10048,2020-03-25,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,175.0,8,No
+10048,2020-03-25,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,175.0,6,No
+10048,2020-03-25,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,95.0,10,No
+10048,2020-03-25,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,95.0,9,No
+10048,2020-03-25,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,95.0,8,No
+10048,2020-03-25,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10048,2020-03-25,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10048,2020-03-25,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10049,2020-03-26,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,315.0,10,No
+10049,2020-03-26,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,315.0,8,No
+10049,2020-03-26,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,315.0,6,No
+10049,2020-03-26,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10049,2020-03-26,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,8,No
+10049,2020-03-26,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10049,2020-03-26,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10049,2020-03-26,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10049,2020-03-26,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10049,2020-03-26,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10049,2020-03-26,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,125.0,9,No
+10049,2020-03-26,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,135.0,6,No
+10049,2020-03-26,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10049,2020-03-26,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10049,2020-03-26,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,7,No
+10049,2020-03-26,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10049,2020-03-26,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10049,2020-03-26,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,6,No
+10049,2020-03-26,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10049,2020-03-26,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,10,No
+10049,2020-03-26,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10050,2020-03-28,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10050,2020-03-28,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10050,2020-03-28,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,30.0,10,No
+10050,2020-03-28,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,30.0,8,No
+10050,2020-03-28,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,30.0,6,No
+10050,2020-03-28,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10050,2020-03-28,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,90.0,6,No
+10050,2020-03-28,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10050,2020-03-28,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,90.0,10,No
+10050,2020-03-28,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,90.0,8,No
+10050,2020-03-28,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,90.0,7,No
+10050,2020-03-28,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,9,No
+10050,2020-03-28,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10050,2020-03-28,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10050,2020-03-28,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10050,2020-03-28,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10050,2020-03-28,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10050,2020-03-28,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,10,No
+10050,2020-03-28,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,8,No
+10050,2020-03-28,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10051,2020-03-29,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10051,2020-03-29,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,8,No
+10051,2020-03-29,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,7,No
+10051,2020-03-29,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10051,2020-03-29,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,8,No
+10051,2020-03-29,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,4,No
+10051,2020-03-29,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,85.0,9,No
+10051,2020-03-29,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,85.0,7,No
+10051,2020-03-29,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,85.0,6,No
+10051,2020-03-29,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,190.0,10,No
+10051,2020-03-29,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,190.0,8,No
+10051,2020-03-29,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,190.0,7,No
+10051,2020-03-29,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,9,No
+10051,2020-03-29,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10051,2020-03-29,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10051,2020-03-29,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10051,2020-03-29,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10051,2020-03-29,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10052,2020-03-31,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,27.5,9,No
+10052,2020-03-31,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,27.5,8,No
+10052,2020-03-31,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,27.5,7,No
+10052,2020-03-31,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10052,2020-03-31,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,8,No
+10052,2020-03-31,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,7,No
+10052,2020-03-31,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,8,No
+10052,2020-03-31,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,7,No
+10052,2020-03-31,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10052,2020-03-31,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10052,2020-03-31,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10052,2020-03-31,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10052,2020-03-31,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,6,No
+10052,2020-03-31,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,5,No
+10052,2020-03-31,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,8,No
+10052,2020-03-31,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,7,No
+10052,2020-03-31,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,6,No
+10052,2020-03-31,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,95.0,10,No
+10052,2020-03-31,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,95.0,8,No
+10052,2020-03-31,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,95.0,6,No
+10053,2020-04-01,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,10,No
+10053,2020-04-01,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,8,No
+10053,2020-04-01,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,7,No
+10053,2020-04-01,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,65.0,10,No
+10053,2020-04-01,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,65.0,8,No
+10053,2020-04-01,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,65.0,7,No
+10053,2020-04-01,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10053,2020-04-01,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,7,No
+10053,2020-04-01,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10053,2020-04-01,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,10,No
+10053,2020-04-01,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,8,No
+10053,2020-04-01,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,7,No
+10053,2020-04-01,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,180.0,10,No
+10053,2020-04-01,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,180.0,8,No
+10053,2020-04-01,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,180.0,6,No
+10053,2020-04-01,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,100.0,10,No
+10053,2020-04-01,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,100.0,8,No
+10053,2020-04-01,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,100.0,7,No
+10053,2020-04-01,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10053,2020-04-01,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10053,2020-04-01,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,4,No
+10054,2020-04-02,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10054,2020-04-02,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,8,No
+10054,2020-04-02,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10054,2020-04-02,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10054,2020-04-02,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,8,No
+10054,2020-04-02,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10054,2020-04-02,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10054,2020-04-02,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,125.0,9,No
+10054,2020-04-02,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,135.0,6,No
+10054,2020-04-02,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10054,2020-04-02,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10054,2020-04-02,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,6,No
+10054,2020-04-02,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10054,2020-04-02,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10054,2020-04-02,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,6,No
+10054,2020-04-02,Glutes and Abs,Machine Kickbacks,Gluteus Maximus,Hamstrings; Gluteus Medius,Glutes,1,137.5,10,No
+10054,2020-04-02,Glutes and Abs,Machine Kickbacks,Gluteus Maximus,Hamstrings; Gluteus Medius,Glutes,2,137.5,8,No
+10054,2020-04-02,Glutes and Abs,Machine Kickbacks,Gluteus Maximus,Hamstrings; Gluteus Medius,Glutes,3,137.5,6,No
+10054,2020-04-02,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10054,2020-04-02,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,9,No
+10054,2020-04-02,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10055,2020-04-04,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10055,2020-04-04,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,7,No
+10055,2020-04-04,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,30.0,10,No
+10055,2020-04-04,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,30.0,8,No
+10055,2020-04-04,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,30.0,7,No
+10055,2020-04-04,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10055,2020-04-04,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,90.0,7,No
+10055,2020-04-04,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10055,2020-04-04,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,90.0,10,No
+10055,2020-04-04,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,90.0,7,No
+10055,2020-04-04,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,90.0,6,No
+10055,2020-04-04,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,9,No
+10055,2020-04-04,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10055,2020-04-04,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10055,2020-04-04,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10055,2020-04-04,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10055,2020-04-04,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,6,No
+10055,2020-04-04,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,10,No
+10055,2020-04-04,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,8,No
+10055,2020-04-04,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10056,2020-04-05,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10056,2020-04-05,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,8,No
+10056,2020-04-05,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,8,No
+10056,2020-04-05,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10056,2020-04-05,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,7,No
+10056,2020-04-05,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10056,2020-04-05,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,85.0,9,No
+10056,2020-04-05,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,85.0,6,No
+10056,2020-04-05,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,85.0,6,No
+10056,2020-04-05,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,190.0,10,No
+10056,2020-04-05,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,190.0,8,No
+10056,2020-04-05,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,190.0,7,No
+10056,2020-04-05,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,10,No
+10056,2020-04-05,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,7,No
+10056,2020-04-05,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10056,2020-04-05,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10056,2020-04-05,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10056,2020-04-05,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No
+10057,2020-04-07,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,1,27.5,10,No
+10057,2020-04-07,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,2,27.5,8,No
+10057,2020-04-07,Shoulders and Arms,Cable Lateral Raises,Lateral Deltoid,Supraspinatus; Upper Trapezius,Shoulders,3,27.5,7,No
+10057,2020-04-07,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,1,88.0,10,No
+10057,2020-04-07,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,2,88.0,9,No
+10057,2020-04-07,Shoulders and Arms,Cable Tricep Pushdown,Triceps Brachii,Anconeus,Triceps,3,88.0,7,No
+10057,2020-04-07,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,1,35.0,8,No
+10057,2020-04-07,Shoulders and Arms,Dumbbell Forearm Curls,Brachioradialis,Biceps Brachii; Brachialis,Forearms,2,35.0,7,No
+10057,2020-04-07,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,1,40.0,10,No
+10057,2020-04-07,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,2,40.0,9,No
+10057,2020-04-07,Shoulders and Arms,Dumbbell Hammer Curl,Brachialis,Biceps Brachii; Brachioradialis,Biceps,3,40.0,7,No
+10057,2020-04-07,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,60.0,10,Yes
+10057,2020-04-07,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,80.0,7,No
+10057,2020-04-07,Shoulders and Arms,Dumbbell Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,80.0,4,No
+10057,2020-04-07,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,90.0,9,No
+10057,2020-04-07,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,90.0,8,No
+10057,2020-04-07,Shoulders and Arms,EZ Bar Skull Crusher,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,90.0,5,No
+10057,2020-04-07,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,95.0,10,No
+10057,2020-04-07,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,95.0,7,No
+10057,2020-04-07,Shoulders and Arms,Preacher Curls,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,95.0,7,No
+10058,2020-04-08,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,1,115.0,10,No
+10058,2020-04-08,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,2,115.0,8,No
+10058,2020-04-08,Chest and Back,Decline Chest Press,Pectoralis Major (Sternal Head),Anterior Deltoid; Triceps Brachii,Chest,3,115.0,7,No
+10058,2020-04-08,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,1,65.0,10,No
+10058,2020-04-08,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,2,65.0,8,No
+10058,2020-04-08,Chest and Back,Dumbbell Shrugs,Trapezius,Levator Scapulae,Traps,3,65.0,7,No
+10058,2020-04-08,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,143.0,10,Yes
+10058,2020-04-08,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,165.0,8,No
+10058,2020-04-08,Chest and Back,Machine Lat Pulldown,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,165.0,6,No
+10058,2020-04-08,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,115.0,10,No
+10058,2020-04-08,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,115.0,8,No
+10058,2020-04-08,Chest and Back,Machine Low Rows,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,3,115.0,7,No
+10058,2020-04-08,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,1,180.0,10,No
+10058,2020-04-08,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,2,180.0,7,No
+10058,2020-04-08,Chest and Back,Machine Pec Deck,Pectoralis Major,Anterior Deltoid,Chest,3,180.0,6,No
+10058,2020-04-08,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,1,100.0,10,No
+10058,2020-04-08,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,2,100.0,8,No
+10058,2020-04-08,Chest and Back,Machine Single Arm Rear Delt Fly,Posterior Deltoid,Rhomboids; Trapezius,Shoulders,3,100.0,7,No
+10058,2020-04-08,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,45.0,10,Yes
+10058,2020-04-08,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,80.0,10,No
+10058,2020-04-08,Chest and Back,Smith Machine Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,5,No
+10059,2020-04-09,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,1,315.0,10,No
+10059,2020-04-09,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,2,315.0,8,No
+10059,2020-04-09,Glutes and Abs,Barbell Hip Thrust,Gluteus Maximus,Hamstrings; Adductor Magnus,Glutes,3,315.0,6,No
+10059,2020-04-09,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,1,80.0,10,No
+10059,2020-04-09,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,2,80.0,8,No
+10059,2020-04-09,Glutes and Abs,Cable Crunches,Rectus Abdominis,External Oblique,Core,3,80.0,8,No
+10059,2020-04-09,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,1,0.0,10,No
+10059,2020-04-09,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,2,0.0,7,No
+10059,2020-04-09,Glutes and Abs,Hanging Leg Raises,Rectus Abdominis,Iliopsoas; Obliques,Core,3,0.0,6,No
+10059,2020-04-09,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,1,45.0,10,Yes
+10059,2020-04-09,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,2,135.0,8,No
+10059,2020-04-09,Glutes and Abs,Machine Belt Squat,Quadriceps,Gluteus Maximus; Adductor Magnus,Quads,3,135.0,7,No
+10059,2020-04-09,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,1,175.0,10,No
+10059,2020-04-09,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,2,175.0,8,No
+10059,2020-04-09,Glutes and Abs,Machine Hip Abductors,Gluteus Medius,Gluteus Minimus; Tensor Fasciae Latae,Glutes,3,175.0,6,No
+10059,2020-04-09,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,1,175.0,10,No
+10059,2020-04-09,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,2,175.0,8,No
+10059,2020-04-09,Glutes and Abs,Machine Hip Adductors,Adductor Magnus,Adductor Longus; Gracilis,Adductors,3,175.0,6,No
+10059,2020-04-09,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,1,180.0,10,No
+10059,2020-04-09,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,2,180.0,9,No
+10059,2020-04-09,Glutes and Abs,Machine Standing Calf Raises,Gastrocnemius,Soleus,Calves,3,180.0,8,No
+10060,2020-04-11,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,1,45.0,10,No
+10060,2020-04-11,Upper,Barbell Row,Latissimus Dorsi,Rhomboids; Biceps Brachii,Back,2,45.0,8,No
+10060,2020-04-11,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,1,30.0,10,No
+10060,2020-04-11,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,2,30.0,8,No
+10060,2020-04-11,Upper,Cable Bayesian Curl,Biceps Brachii,Brachialis; Brachioradialis,Biceps,3,30.0,7,No
+10060,2020-04-11,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,1,70.0,10,Yes
+10060,2020-04-11,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,2,90.0,6,No
+10060,2020-04-11,Upper,Dumbbell Incline Press,Pectoralis Major (Clavicular Head),Anterior Deltoid; Triceps Brachii,Chest,3,90.0,6,No
+10060,2020-04-11,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,1,90.0,10,No
+10060,2020-04-11,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,2,90.0,7,No
+10060,2020-04-11,Upper,Machine Cable Chest Fly,Pectoralis Major,Anterior Deltoid,Chest,3,90.0,6,No
+10060,2020-04-11,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,1,95.0,8,No
+10060,2020-04-11,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,2,95.0,7,No
+10060,2020-04-11,Upper,Machine Shoulder Press,Anterior Deltoid,Lateral Deltoid; Triceps Brachii,Shoulders,3,95.0,6,No
+10060,2020-04-11,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,1,0.0,10,No
+10060,2020-04-11,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,2,0.0,9,No
+10060,2020-04-11,Upper,Pull-Ups,Latissimus Dorsi,Biceps Brachii; Teres Major,Back,3,0.0,7,No
+10060,2020-04-11,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,1,49.5,10,No
+10060,2020-04-11,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,2,49.5,9,No
+10060,2020-04-11,Upper,Rope Overhead Tricep Extension,Triceps Brachii (Long Head),Triceps Brachii (Lateral Head); Anconeus,Triceps,3,49.5,6,No
+10061,2020-04-12,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,1,115.0,10,No
+10061,2020-04-12,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,2,115.0,9,No
+10061,2020-04-12,Lower,Barbell Calf Raises,Gastrocnemius,Soleus,Calves,3,115.0,8,No
+10061,2020-04-12,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,1,45.0,10,Yes
+10061,2020-04-12,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,2,115.0,7,No
+10061,2020-04-12,Lower,Barbell Squat,Quadriceps,Gluteus Maximus; Hamstrings,Quads,3,115.0,5,No
+10061,2020-04-12,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,1,85.0,10,No
+10061,2020-04-12,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,2,85.0,7,No
+10061,2020-04-12,Lower,Dumbbell RDL,Hamstrings,Gluteus Maximus; Erector Spinae,Hamstrings,3,85.0,6,No
+10061,2020-04-12,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,1,190.0,10,No
+10061,2020-04-12,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,2,190.0,8,No
+10061,2020-04-12,Lower,Machine Leg Extension,Quadriceps,Vastus Lateralis; Vastus Medialis,Quads,3,190.0,7,No
+10061,2020-04-12,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,1,45.0,10,No
+10061,2020-04-12,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,2,45.0,8,No
+10061,2020-04-12,Lower,Weighted Back Extension,Erector Spinae,Gluteus Maximus; Hamstrings,Back,3,45.0,7,No
+10061,2020-04-12,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,1,45.0,10,No
+10061,2020-04-12,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,2,45.0,8,No
+10061,2020-04-12,Lower,Weighted Crunches,Rectus Abdominis,External Oblique; Internal Oblique,Core,3,45.0,7,No

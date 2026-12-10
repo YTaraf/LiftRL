@@ -103,7 +103,7 @@ def main() -> None:
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", default="data/raw/Exercise_History.xlsx")
+    parser.add_argument("--data", default="data/public/workout_sample.csv")
     parser.add_argument("--config", default="experiments/configs/progression_baseline.json")
     parser.add_argument("--output", default="experiments/results/baseline_recommendations.csv")
     args = parser.parse_args()
