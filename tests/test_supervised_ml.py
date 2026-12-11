@@ -30,6 +30,42 @@ def test_examples_use_prior_history_and_exclude_warmups():
     assert (examples.Date > pd.Timestamp("2024-01-01")).all()
 
 
+def test_supervised_examples_use_each_bodyweight_exercise_load_convention():
+    """Build Pull-Up features at total resistance and HLR features externally only.
+
+    Returns:
+        None; checks zero and positive external loads stay in their configured basis.
+    """
+    rows = []
+    for workout in range(5):
+        date = pd.Timestamp("2024-01-01") + pd.Timedelta(days=workout * 7)
+        for exercise, weight in (("Pull-Ups", 2.5), ("Hanging Leg Raises", 0.0)):
+            for set_number, reps in enumerate((9, 8), start=1):
+                rows.append({
+                    "Workout_ID": workout,
+                    "Date": date,
+                    "Exercise": exercise,
+                    "Muscle_Group": "Bodyweight",
+                    "Set_Number": set_number,
+                    "Weight": weight,
+                    "Reps": reps,
+                    "Is_Warmup": False,
+                })
+    configs = {
+        "Pull-Ups": ExerciseConfig(6, 10, 2, 2.5, min_history_sessions=2,
+                                   bodyweight_load=170, min_weight=170),
+        "Hanging Leg Raises": ExerciseConfig(7, 10, 2, 2.5, min_history_sessions=2,
+                                             allow_zero_external_load=True),
+    }
+
+    examples = build_examples(pd.DataFrame(rows), configs, minimum_history=2)
+
+    pullup_loads = examples.loc[examples.exercise == "Pull-Ups", "candidate_load"]
+    leg_raise_loads = examples.loc[examples.exercise == "Hanging Leg Raises", "candidate_load"]
+    assert not pullup_loads.empty and pullup_loads.eq(172.5).all()
+    assert not leg_raise_loads.empty and leg_raise_loads.eq(0).all()
+
+
 def test_models_are_reproducibly_constructed():
     """Check the supervised model factory exposes both expected pipelines."""
     assert set(make_models(7)) == {"ridge", "random_forest"}

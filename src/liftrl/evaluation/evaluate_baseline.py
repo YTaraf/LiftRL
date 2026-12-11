@@ -61,7 +61,10 @@ def evaluate(frame: pd.DataFrame, configs: dict[str, ExerciseConfig]) -> tuple[p
             exercise = str(exercise_name).strip()
             config = configs.get(exercise, configs["*"])
             sessions, warnings = build_exercise_sessions(
-                prior, exercise, bodyweight_load=config.bodyweight_load
+                prior,
+                exercise,
+                bodyweight_load=config.bodyweight_load,
+                allow_zero_external_load=config.allow_zero_external_load,
             )
             recommendation = recommend_next_session(exercise, sessions, config)
             rows.append({"date": date, "workout_id": workout_id, **recommendation.to_dict(), "data_warnings": warnings})
@@ -91,10 +94,15 @@ def evaluate(frame: pd.DataFrame, configs: dict[str, ExerciseConfig]) -> tuple[p
 
 
 def main() -> None:
-    """Run the command-line holdout evaluation and save private result files.
+    """Run the chronological baseline evaluation from a selected workout file.
 
     Returns:
-        None. Writes a recommendation CSV and a JSON summary under the output path.
+        None. Writes per-session recommendations and a JSON summary locally.
+
+    Notes:
+        The full private workbook is the default input. A smaller public-sample
+        run must be selected explicitly with ``--data``; saved artifacts can
+        contain private-history-derived recommendation details.
 
     Raises:
         FileNotFoundError: If the workbook or configuration file is missing.
@@ -103,7 +111,11 @@ def main() -> None:
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", default="data/public/workout_sample.csv")
+    parser.add_argument(
+        "--data",
+        default="data/raw/Exercise_History.xlsx",
+        help="Full local workout workbook (default); set explicitly for a smaller-scope demo.",
+    )
     parser.add_argument("--config", default="experiments/configs/progression_baseline.json")
     parser.add_argument("--output", default="experiments/results/baseline_recommendations.csv")
     args = parser.parse_args()

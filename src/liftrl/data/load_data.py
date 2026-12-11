@@ -86,7 +86,10 @@ def prepare_workout_data(frame: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, A
     report["invalid_warmup_flags"] = int(invalid_warmup.sum())
     report["missing_workout_ids"] = int(result["Workout_ID"].isna().sum())
     report["missing_exercises"] = int(result["Exercise"].isna().sum())
-    report["nonpositive_weights"] = int((result["Weight"] <= 0).fillna(False).sum())
+    # Separate valid zero external loads from negative values that require review.
+    report["zero_weights"] = int(result["Weight"].eq(0).sum())
+    report["negative_weights"] = int(result["Weight"].lt(0).sum())
+    report["positive_weights"] = int(result["Weight"].gt(0).sum())
     report["nonpositive_reps"] = int((result["Reps"] <= 0).fillna(False).sum())
     report["nonpositive_set_numbers"] = int((result["Set_Number"] <= 0).fillna(False).sum())
     # Flag workout IDs that would otherwise mix records from different dates.

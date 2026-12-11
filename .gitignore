@@ -29,3 +29,6 @@ experiments/results/**
 
 # Owner review manifest contains source workout identifiers and original dates.
 /data/processed/public_release_review/
+
+# Keep the complete research paper and its generated materials local.
+/docs/paper/

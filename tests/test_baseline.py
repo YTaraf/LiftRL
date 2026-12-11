@@ -205,3 +205,26 @@ def test_fractional_repetitions_require_review(config):
     result = recommend_next_session("Bench", [session([10,10,10]), invalid], config)
     assert result.action == "review"
     assert "whole numbers" in result.reason
+
+
+def test_hanging_leg_raise_zero_external_load_can_increase_by_one_step():
+    """Allow zero external load without adding bodyweight or blocking progression.
+
+    Returns:
+        None; checks the stored and recommended load remain external-load values.
+    """
+    cfg = ExerciseConfig(
+        7, 10, 3, 2.5, min_history_sessions=2,
+        max_weight_change_fraction=1.0, allow_zero_external_load=True,
+    )
+    rows = [
+        session([10, 10, 10], weight=0, date="2026-01-01", exercise="Hanging Leg Raises"),
+        session([10, 10, 10], weight=0, date="2026-01-08", exercise="Hanging Leg Raises"),
+    ]
+
+    result = recommend_next_session("Hanging Leg Raises", rows, cfg)
+
+    assert result.action == "increase"
+    assert result.weight_basis == "recorded external load only"
+    assert result.previous_weight == result.previous_external_load == 0.0
+    assert result.recommended_weight == result.recommended_external_load == 2.5

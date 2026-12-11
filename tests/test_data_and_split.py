@@ -32,6 +32,23 @@ def test_prepare_reports_quality_without_dropping_rows():
     assert frame["Is_Warmup"].sum() == 1
 
 
+def test_weight_quality_separates_zero_and_negative_values():
+    """Report zero, negative, and positive recorded weights separately.
+
+    Returns:
+        None; asserts each weight category has its own count.
+    """
+    frame = sample()
+    frame.loc[1, "Weight"] = 0
+    frame.loc[2, "Weight"] = -5
+
+    _, report = prepare_workout_data(frame)
+
+    assert report["zero_weights"] == 1
+    assert report["negative_weights"] == 1
+    assert report["positive_weights"] == 2
+
+
 def test_warmups_removed_and_order_retained():
     """Check that session construction excludes warm-ups and orders sets.
 
@@ -43,6 +60,36 @@ def test_warmups_removed_and_order_retained():
     assert not warnings
     assert sessions[0]["Set_Number"].tolist() == [2,3,4]
     assert sessions[0]["Reps"].tolist() == [10,9,8]
+
+
+def test_bodyweight_exercise_load_conventions_are_configurable():
+    """Keep Pull-Ups as total resistance and Hanging Leg Raises external-only.
+
+    Returns:
+        None; asserts the two exercise-specific load representations.
+    """
+    frame = pd.DataFrame({
+        "Workout_ID": [1, 1, 2, 2],
+        "Date": pd.to_datetime(["2026-01-01"] * 2 + ["2026-01-08"] * 2),
+        "Exercise": ["Pull-Ups"] * 2 + ["Hanging Leg Raises"] * 2,
+        "Set_Number": [1, 2, 1, 2],
+        "Is_Warmup": [False] * 4,
+        "Weight": [0.0, 2.5, 0.0, 2.5],
+        "Reps": [8, 7, 10, 9],
+    })
+
+    pullups, pullup_warnings = build_exercise_sessions(
+        frame, "Pull-Ups", bodyweight_load=170.0
+    )
+    leg_raises, leg_raise_warnings = build_exercise_sessions(
+        frame, "Hanging Leg Raises", allow_zero_external_load=True
+    )
+
+    assert not pullup_warnings and not leg_raise_warnings
+    assert pullups[0]["Weight"].tolist() == [170.0, 172.5]
+    assert pullups[0]["External_Load"].tolist() == [0.0, 2.5]
+    assert leg_raises[0]["Weight"].tolist() == [0.0, 2.5]
+    assert "External_Load" not in leg_raises[0]
 
 
 def test_noncontiguous_numbering_flagged():

@@ -250,8 +250,8 @@
       "permitted_final_set_decline": 1,
       "substantial_decline": 4,
       "max_weight_change_fraction": 1.0,
-      "min_weight": 170.0,
-      "bodyweight_load": 170.0
+      "min_weight": 0.0,
+      "allow_zero_external_load": true
     },
     "Machine Belt Squat": {
       "target_min_reps": 6,

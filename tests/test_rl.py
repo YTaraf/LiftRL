@@ -93,3 +93,25 @@ def test_bodyweight_initialization_preserves_recorded_total_load():
     env=ExerciseProgressionEnv("Pull-Ups",config,[session],(170,175),seed=1)
     _,info=env.reset(seed=1)
     assert info["load"]==172.5
+
+
+def test_hanging_leg_raise_environment_keeps_external_load_only_from_zero():
+    """Allow the HLR simulator to increase external load from zero without an offset.
+
+    Returns:
+        None; asserts the environment starts and changes load in external-load units.
+    """
+    config = ExerciseConfig(
+        target_min_reps=7, target_max_reps=10, expected_working_sets=2,
+        weight_increment=2.5, min_history_sessions=1,
+        max_weight_change_fraction=1.0, allow_zero_external_load=True,
+    )
+    session = pd.DataFrame({"Set_Number": [1, 2], "Weight": [0.0, 0.0], "Reps": [9, 8]})
+    session.attrs.update(date=pd.Timestamp("2025-01-01"), workout_id=1)
+    env = ExerciseProgressionEnv("Hanging Leg Raises", config, [session], (0.0, 5.0), seed=2)
+
+    _, info = env.reset(seed=2)
+    assert info["load"] == 0.0
+    assert env.valid_action(2)
+    _, _, _, step_info = env.step(2)
+    assert step_info["load"] == 2.5

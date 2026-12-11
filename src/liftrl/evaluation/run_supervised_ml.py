@@ -9,14 +9,28 @@ import joblib
 
 from liftrl.data.load_data import load_workout_data, prepare_workout_data
 from liftrl.evaluation.evaluate_baseline import load_configs
-from liftrl.evaluation.supervised_ml import build_examples, evaluate_models, recommend_loads, chronological_example_split
+from liftrl.evaluation.supervised_ml import (
+    build_examples,
+    chronological_example_split,
+    evaluate_models,
+    recommend_loads,
+)
 from liftrl.features.exercise_history import build_exercise_sessions
 
 
 def main() -> None:
-    """Run causal example construction, model comparison, and candidate-load scoring."""
+    """Build temporal examples, compare predictors, and score exploratory candidates.
+
+    Command-line inputs select the local workbook, exercise configuration, and
+    output directory. Artifacts are written locally because they derive from
+    private workout history.
+    """
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", default="data/public/workout_sample.csv")
+    parser.add_argument(
+        "--data",
+        default="data/raw/Exercise_History.xlsx",
+        help="Full local workout workbook (default); set explicitly for a smaller-scope demo.",
+    )
     parser.add_argument("--config", default="experiments/configs/progression_baseline.json")
     parser.add_argument("--output-dir", default="experiments/results")
     args = parser.parse_args()
@@ -36,8 +50,12 @@ def main() -> None:
     latest = {}
     for name in examples.exercise.unique():
         conf = configs.get(name, configs["*"])
-        offset = 0 if name == "Hanging Leg Raises" else conf.bodyweight_load
-        sessions, _ = build_exercise_sessions(frame, name, bodyweight_load=offset)
+        sessions, _ = build_exercise_sessions(
+            frame,
+            name,
+            bodyweight_load=conf.bodyweight_load,
+            allow_zero_external_load=conf.allow_zero_external_load,
+        )
         latest[name] = sessions
     recs = recommend_loads(model, latest, configs, training_examples=development)
     out = Path(args.output_dir)
@@ -47,7 +65,10 @@ def main() -> None:
     (out / "supervised_ml_report.json").write_text(json.dumps(report, indent=2, default=str))
     # Preserve the selected fitted pipeline locally for audit and reproducible reference.
     joblib.dump(model, out / "selected_supervised_model.joblib")
-    print(f"Built {len(examples)} set examples; selected {report['selected_model']}; report and recommendations saved under {out}.")
+    print(
+        f"Built {len(examples)} set examples; selected {report['selected_model']}; "
+        f"report and recommendations saved under {out}."
+    )
 
 
 if __name__ == "__main__":

@@ -4,13 +4,15 @@ LiftRL is a completed Part 1 educational research prototype for personalized wor
 
 The project is a research portfolio, not a validated training recommendation system. Its data records workouts performed, not direct muscle-growth outcomes or the results of untried loads.
 
+The detailed academic manuscript is maintained in the local `docs/paper/` folder, which is intentionally excluded from Git. This repository summarizes its full-history findings below and in the notebooks without publishing the private workbook or individual set records.
+
 ## Dataset and preparation
 
 The public dataset, [`data/public/workout_sample.csv`](data/public/workout_sample.csv), contains 1,221 set-level rows from 61 selected workouts, with 36 exercise names represented. It is a limited sample of personal workout records, not a synthetic dataset or a representation of the full 6,092-row, 305-workout source history. Public workout IDs are remapped; dates are shifted consistently to preserve ordering and intervals. The sample retains the fields needed for analysis, including exercise, load, repetitions, warm-up status, and muscle labels. See [the sample notes](data/public/README.md) and the [per-workout summary](data/public/selected_public_workouts.csv).
 
-The original workbook is not included. It stays at `data/raw/Exercise_History.xlsx` locally and is ignored by Git. Notebook code prefers that file when present and otherwise uses the public sample. The saved notebook tables, charts, and metrics in this release were generated from the complete local history; dates were shifted in memory. These full-history-derived outputs are being shared intentionally, but the source workbook and complete set-level records are not included. A public clone can rerun the notebooks on the limited sample, but its results will differ and cover less history.
+The original workbook is not included. Keep it locally at `data/raw/Exercise_History.xlsx`; Git ignores that path. All six research notebooks require this workbook and stop with a clear error if it is missing; they never silently substitute the public sample. Saved aggregate notebook outputs were generated from the complete local history, with dates shifted in memory. A public clone can use the limited sample for an explicitly selected smaller-scope demo, but it cannot reproduce the full-history findings without the private workbook.
 
-The data pipeline validates the set-level schema, parses dates and numeric fields, checks duplicates and missing values, identifies inconsistent workout/set numbering, and excludes warm-ups from progression histories. It keeps exercise sessions and dates together for chronological evaluation. Per-exercise configuration records repetition targets, expected working sets, load increments, loading conventions, and history requirements. Targets are capped at 10 reps. Pull-Ups and Hanging Leg Raises use a 170 lb bodyweight component plus recorded external load.
+The data pipeline validates the set-level schema, parses dates and numeric fields, checks duplicates and missing values, identifies inconsistent workout/set numbering, and excludes warm-ups from progression histories. It keeps exercise sessions and dates together for chronological evaluation. Per-exercise configuration records repetition targets, expected working sets, load increments, loading conventions, and history requirements. Targets are capped at 10 reps. Pull-Ups use the configured 170 lb bodyweight component plus recorded external load; Hanging Leg Raises use recorded external load only, with no bodyweight offset.
 
 ## Methods and findings
 
@@ -20,11 +22,11 @@ The baseline evaluates ordered working-set repetitions, recent history for the s
 
 ### Supervised prediction
 
-Ridge Regression and Random Forest predict repetitions at a load that was actually used. Validation MAE selects the model; a chronological held-out test is compared with persistence, which predicts from the previous session's corresponding-set reps. On the latest full-history evaluation, persistence had **0.169 test MAE**, compared with **0.474 for Ridge** and **0.384 for Random Forest**. Feature ablation did not change the conclusion: persistence outperformed the learned models. The supervised models are retained as weak comparators, and candidate-load scores are not validated recommendations.
+Ridge Regression and Random Forest predict repetitions at a load that was actually used. Validation MAE selects the model; a chronological held-out test is compared with persistence, which predicts from the previous session's corresponding-set reps. On the corrected full-history evaluation, persistence had **0.165 test MAE** (0.438 RMSE), compared with **0.459 MAE** for Ridge and **0.383 MAE** (0.534 RMSE) for full-feature Random Forest. Feature ablation did not change the conclusion: persistence outperformed the learned models. The supervised models are retained as weak comparators, and candidate-load scores are not validated recommendations.
 
 ### Q-learning experiment
 
-The RL prototype uses exercise-specific tabular Q-learning with decrease, maintain, and increase actions in a custom simulator initialized from historical sessions. Future transitions and rewards are simulated; assumed load response, drift, noise, and a short-horizon repetition-range reward drive the results. In the matched full-history simulation, mean reward was **22.49 maintain-only**, **22.34 rule baseline**, **19.73 Q-learning**, and **16.12 random**. Q-learning did not outperform maintain-only or the rule baseline. The state table had sparse coverage and convergence was not demonstrated. These scores are simulated, not workout outcomes.
+The RL prototype uses exercise-specific tabular Q-learning with decrease, maintain, and increase actions in a custom simulator initialized from historical sessions. Future transitions and rewards are simulated; assumed load response, drift, noise, and a short-horizon repetition-range reward drive the results. In the corrected matched-randomness full-history simulation, mean reward was **22.54 maintain-only**, **22.39 rule baseline**, **19.86 Q-learning**, and **16.36 random**. Q-learning did not outperform maintain-only or the rule baseline. The state table had sparse coverage and convergence was not demonstrated. These scores are simulated, not workout outcomes.
 
 ## Limitations
 
@@ -43,13 +45,15 @@ python3 -m pip install -e '.[notebooks,test]'
 PYTHONPATH=src python3 -m pytest
 ```
 
-Run the reproducible public-sample pipelines with:
+Run the full-history pipelines with the workbook at `data/raw/Exercise_History.xlsx`:
 
 ```bash
-PYTHONPATH=src python3 -m liftrl.evaluation.evaluate_baseline --data data/public/workout_sample.csv
-PYTHONPATH=src python3 -m liftrl.evaluation.run_supervised_ml --data data/public/workout_sample.csv
-PYTHONPATH=src python3 -m liftrl.rl.run_experiment --data data/public/workout_sample.csv
+PYTHONPATH=src python3 -m liftrl.evaluation.evaluate_baseline
+PYTHONPATH=src python3 -m liftrl.evaluation.run_supervised_ml
+PYTHONPATH=src python3 -m liftrl.rl.run_experiment
 ```
+
+To run a smaller-scope demonstration explicitly, pass `--data data/public/workout_sample.csv`. Those outputs are not the full-history paper results.
 
 Run all six Jupyter notebooks from a clean kernel, in numerical order:
 
@@ -60,7 +64,11 @@ Run all six Jupyter notebooks from a clean kernel, in numerical order:
 5. [04 — RL training and simulation evaluation](notebooks/04_rl_training_and_evaluation.ipynb)
 6. [05 — Part 1 model findings](notebooks/05_model_findings.ipynb)
 
-The outputs currently saved in all six notebooks are full-history results. In this working copy, the local workbook is available; on a public clone it is absent, so the same code falls back to `data/public/workout_sample.csv` and regenerates smaller-scope results.
+The saved outputs in all six notebooks are full-history results. To rerun them, place the private workbook at `data/raw/Exercise_History.xlsx`; without it, each notebook stops instead of falling back to `data/public/workout_sample.csv`.
+
+## Acknowledgments
+
+This project was developed with assistance from OpenAI Codex and ChatGPT as AI tools under human supervision. The author reviewed and is responsible for the project's data handling, analyses, interpretations, and final content.
 
 ## License
 

@@ -16,9 +16,18 @@ from liftrl.rl.experiment import run_experiment
 
 
 def main() -> None:
-    """Train policies, run matched simulated comparisons, and save private artifacts."""
+    """Train and compare simulated policies from the full local workout history.
+
+    Command-line inputs select the workbook, config, output directory, and
+    episode count. Saved policy and training artifacts remain local because
+    they contain private-history-derived states and simulated results.
+    """
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", default="data/public/workout_sample.csv")
+    parser.add_argument(
+        "--data",
+        default="data/raw/Exercise_History.xlsx",
+        help="Full local workout workbook (default); set explicitly for a smaller-scope demo.",
+    )
     parser.add_argument("--config", default="experiments/configs/progression_baseline.json")
     parser.add_argument("--output-dir", default="experiments/results/rl")
     parser.add_argument("--episodes", type=int, default=500)
@@ -32,17 +41,39 @@ def main() -> None:
     sessions = {}
     for exercise in scope:
         cfg = configs.get(exercise, configs["*"])
-        offset = 0.0 if exercise == "Hanging Leg Raises" else cfg.bodyweight_load
-        sessions[exercise], _ = build_exercise_sessions(frame, exercise, bodyweight_load=offset)
+        sessions[exercise], _ = build_exercise_sessions(
+            frame,
+            exercise,
+            bodyweight_load=cfg.bodyweight_load,
+            allow_zero_external_load=cfg.allow_zero_external_load,
+        )
     simulator = SimulatorConfig()
     agents, results, training = run_experiment(sessions, configs, args.episodes, range(5), simulator)
-    output=Path(args.output_dir); output.mkdir(parents=True,exist_ok=True)
-    joblib.dump({"agents":agents,"simulator":simulator,"episodes":args.episodes,"seeds":list(range(5)),"simulated_only":True},output/"q_learning_policy.joblib")
-    results.to_csv(output/"policy_comparison_simulated.csv",index=False)
-    training.to_csv(output/"training_rewards_simulated.csv",index=False)
-    summary=(results.groupby("policy").agg(mean_cumulative_reward=("cumulative_reward","mean"),
-            mean_rep_range_rate=("rep_range_rate","mean"),mean_invalid_actions=("invalid_actions","mean"),
-            mean_load_changes=("load_changes","mean"),episodes=("seed","count")).reset_index())
+    output = Path(args.output_dir)
+    output.mkdir(parents=True, exist_ok=True)
+    policy_artifact = {
+        "agents": agents,
+        "simulator": simulator,
+        "episodes": args.episodes,
+        "seeds": list(range(5)),
+        "simulated_only": True,
+    }
+    joblib.dump(policy_artifact, output / "q_learning_policy.joblib")
+    results.to_csv(output / "policy_comparison_simulated.csv", index=False)
+    training.to_csv(output / "training_rewards_simulated.csv", index=False)
+
+    # Aggregate simulation metrics by policy for the saved comparison report.
+    summary = (
+        results.groupby("policy")
+        .agg(
+            mean_cumulative_reward=("cumulative_reward", "mean"),
+            mean_rep_range_rate=("rep_range_rate", "mean"),
+            mean_invalid_actions=("invalid_actions", "mean"),
+            mean_load_changes=("load_changes", "mean"),
+            episodes=("seed", "count"),
+        )
+        .reset_index()
+    )
     summary.to_json(output/"summary_simulated.json",orient="records",indent=2)
     (output/"evaluation_metadata_simulated.json").write_text(json.dumps({
         "status": "simulated only",
@@ -53,7 +84,7 @@ def main() -> None:
         "baseline_and_supervised_outputs_used_as_rewards": False,
         "seed_count": 5,
         "episodes_per_exercise": args.episodes,
-    },indent=2))
+    }, indent=2))
     print(f"Simulated {len(results)} policy episodes across {len(agents)} exercises; outputs: {output}")
 
 

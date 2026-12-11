@@ -37,7 +37,8 @@ def build_examples(frame: pd.DataFrame, configs: dict, minimum_history: int = 3)
         minimum_history: Number of past sessions required before emitting examples.
 
     Returns:
-        Rows containing causal features, actual observed reps target, workout/date identifiers.
+        Rows containing prior-session features, the actually observed reps target,
+        and internal workout/date keys used for leakage-safe splitting.
     """
     rows = []
     names = frame["Exercise"].dropna().astype(str).str.strip().unique()
@@ -45,9 +46,12 @@ def build_examples(frame: pd.DataFrame, configs: dict, minimum_history: int = 3)
         config = configs.get(name, configs.get("*"))
         if config is None:
             continue
-        # Hanging Leg Raises remain in the recorded external-load convention.
-        offset = 0.0 if name == "Hanging Leg Raises" else float(getattr(config, "bodyweight_load", 0.0))
-        sessions, _ = build_exercise_sessions(frame, name, bodyweight_load=offset)
+        sessions, _ = build_exercise_sessions(
+            frame,
+            name,
+            bodyweight_load=float(getattr(config, "bodyweight_load", 0.0)),
+            allow_zero_external_load=bool(getattr(config, "allow_zero_external_load", False)),
+        )
         prior: list[pd.DataFrame] = []
         for session in sessions:
             if len(prior) >= minimum_history:
@@ -80,12 +84,28 @@ def build_examples(frame: pd.DataFrame, configs: dict, minimum_history: int = 3)
 
 
 def chronological_example_split(examples: pd.DataFrame):
-    """Split examples by date while keeping all same-date workouts together."""
+    """Split set examples chronologically without separating a workout date.
+
+    Args:
+        examples: Set-level targets with a date column.
+
+    Returns:
+        Training, validation, and test DataFrames in chronological order.
+    """
     return chronological_split(examples)
 
 
 def make_models(seed: int = 42, features: list[str] | None = None) -> dict[str, Pipeline]:
-    """Build reproducible Ridge and Random Forest pipelines with train-fitted preprocessing."""
+    """Build Ridge and Random Forest pipelines for a selected feature set.
+
+    Args:
+        seed: Random Forest seed for reproducible fitting.
+        features: Optional subset of :data:`FEATURES` to include.
+
+    Returns:
+        Pipelines with imputation, encoding/scaling, and estimator steps. The
+        preprocessing objects are fitted only when the pipeline is trained.
+    """
     features = features or FEATURES
     numeric_columns = [column for column in NUMERIC_FEATURES if column in features]
     categorical_columns = [column for column in CATEGORICAL_FEATURES if column in features]
@@ -142,7 +162,20 @@ def evaluate_feature_ablations(examples: pd.DataFrame, seed: int = 42) -> pd.Dat
 
 
 def evaluate_models(examples: pd.DataFrame, seed: int = 42):
-    """Fit on train only, select by validation MAE, and report untouched test metrics."""
+    """Compare both regressors and persistence on one chronological split.
+
+    Args:
+        examples: Set-level examples with historical features and observed reps.
+        seed: Random Forest seed.
+
+    Returns:
+        The selected pipeline refitted on train plus validation, and a report
+        containing split sizes/dates, validation selection scores, and test metrics.
+
+    Notes:
+        Test outcomes are read only for final evaluation. Validation MAE selects
+        the estimator; test data is not used to fit or select it.
+    """
     train, validation, test = chronological_example_split(examples)
     models = make_models(seed)
     reports = {}
@@ -199,6 +232,10 @@ def recommend_loads(model: Pipeline, latest_sessions: dict[str, list[pd.DataFram
 
     Returns:
         Exercise recommendations with review flags and evaluated candidate diagnostics.
+
+    Notes:
+        This layer checks configuration limits and model support. Its candidate
+        scores are counterfactual diagnostics, not validated recommendations.
     """
     results = []
     for name, sessions in latest_sessions.items():
@@ -214,16 +251,16 @@ def recommend_loads(model: Pipeline, latest_sessions: dict[str, list[pd.DataFram
             continue
         base = float(recent.Weight.median())
         step = float(config.weight_increment)
-        offset = 0 if name == "Hanging Leg Raises" else float(config.bodyweight_load)
         candidates = sorted({base-step, base, base+step})
-        max_delta = abs(base) * config.max_weight_change_fraction
+        reference_load = base
+        if config.allow_zero_external_load and base == 0:
+            reference_load = step
+        max_delta = abs(reference_load) * config.max_weight_change_fraction
         candidates = [x for x in candidates if x >= config.min_weight and abs(x-base) <= max_delta + 1e-9]
-        model_previous_load = base + offset if offset and name != "Hanging Leg Raises" else base
-        if offset and name != "Hanging Leg Raises":
-            # Predictor features use total resistance for pull-ups; recommended output remains in stored convention.
-            candidate_model_loads = [x + offset for x in candidates]
-        else:
-            candidate_model_loads = candidates
+        # Session weights already use their configured model convention: total resistance
+        # for Pull-Ups and recorded external load for Hanging Leg Raises.
+        model_previous_load = base
+        candidate_model_loads = candidates
         preds = []
         candidate_audit = []
         for candidate, model_load in zip(candidates, candidate_model_loads):

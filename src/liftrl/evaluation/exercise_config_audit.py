@@ -345,9 +345,16 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
         else:
             config["maximum_weight_change_status"] = "awaiting user decision"
         if exercise in bodyweight_exercises:
-            config["bodyweight_load"] = reviewed_bodyweight.get(exercise, 0.0)
-            config["weight_basis"] = "total resistance = bodyweight + recorded external load"
-            config["minimum_total_resistance"] = reviewed_bodyweight.get(exercise, 0.0)
+            bodyweight_load = reviewed_bodyweight.get(exercise, 0.0)
+            config["bodyweight_load"] = bodyweight_load
+            if bodyweight_load:
+                config["weight_basis"] = "total resistance = bodyweight + recorded external load"
+                config["minimum_total_resistance"] = bodyweight_load
+                config["allow_zero_external_load"] = False
+            else:
+                config["weight_basis"] = "recorded external load only; no bodyweight offset"
+                config["minimum_total_resistance"] = None
+                config["allow_zero_external_load"] = True
             config["weight_increment"] = reviewed_increments.get(exercise)
             config["minimum_permitted_weight_change"] = 0 if exercise in reviewed_increments else None
             config["maximum_permitted_weight_change"] = None
@@ -480,7 +487,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
                   "Historical weight-step candidates came from adjacent constant-load sessions and may reflect skipped steps. The user reviewed an increment for every current-routine exercise; the configured maximum is one increment per session.",
                   "The user-selected minimum history cutoff is eight valid sessions (the exercise-count Q1); it is not a reliability guarantee.",
                   "Within-session variable working weights remain review cases, per user decision.",
-                  "Bodyweight movements use confirmed bodyweight plus recorded external load as total resistance. The external-load increment is user-confirmed at 2.5 lb for Pull-Ups and Hanging Leg Raises.",
+                  "Pull-Ups use 170 lb bodyweight plus recorded external load as the total-resistance convention. Hanging Leg Raises retain recorded external load only; no bodyweight offset is added. Both use a confirmed 2.5 lb external-load increment.",
                   "Name similarity pairs are review prompts; no names were merged.",
               ]}
     report["current_routine_exercises"] = len(current_routine)
@@ -498,7 +505,7 @@ def write_audit(input_path: str | Path, output_dir: str | Path) -> None:
         "- Sessions with different working weights across sets remain review cases, as confirmed by the user.",
         "- Cable Lateral Raises, Machine Pec Deck, and Machine Belt Squat should use one working weight across sets in future sessions; historical variable-weight sessions remain review cases.",
         "- Per-side machine plate loads are kept as recorded. Where a machine's starting resistance is unknown, total load remains unresolved and is listed in `machine_starting_resistance_needed.csv`.",
-        "- Pull-Ups and Hanging Leg Raises use total resistance = 170 lb bodyweight + recorded external load. A recorded zero means no external load, not zero resistance. Their confirmed external-load increment and maximum change are 2.5 lb per session.", "",
+        "- Pull-Ups use total resistance = 170 lb bodyweight + recorded external load. Hanging Leg Raises retain recorded external load only; zero is a valid recorded load and no 170 lb offset is added. Both use a confirmed 2.5 lb increment, with at most one increment per session.", "",
         "## Files", "",
         "- `current_routine_sets.csv`: private set-level rows for current-routine exercises only.",
         "- `exercise_inventory.csv`: historical counts, distributions, and loading notes.",

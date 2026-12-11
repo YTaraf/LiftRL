@@ -26,6 +26,7 @@ class ExerciseConfig:
         min_weight: Minimum allowed recommended load.
         max_weight: Optional maximum allowed recommended load.
         bodyweight_load: Bodyweight component added to recorded external load.
+        allow_zero_external_load: Whether zero recorded external load is valid.
 
     Raises:
         ValueError: If targets, limits, increments, or bodyweight are invalid.
@@ -42,6 +43,7 @@ class ExerciseConfig:
     min_weight: float = 0.0
     max_weight: float | None = None
     bodyweight_load: float = 0.0
+    allow_zero_external_load: bool = False
 
     def __post_init__(self) -> None:
         """Validate targets and bounds after dataclass fields are initialized.
@@ -151,7 +153,10 @@ def _weight_for(action: Action, previous: float, config: ExerciseConfig) -> tupl
         return previous, None
     if action not in {"increase", "decrease"}:
         return None, None
-    permitted_change = previous * config.max_weight_change_fraction
+    reference_weight = previous
+    if config.allow_zero_external_load and previous == 0:
+        reference_weight = config.weight_increment
+    permitted_change = reference_weight * config.max_weight_change_fraction
     # Never invent a smaller step when the configured increment does not fit.
     steps = math.floor((permitted_change + 1e-12) / config.weight_increment)
     if steps < 1:
@@ -185,8 +190,13 @@ def recommend_next_session(
     """
     if config is None:
         return Recommendation(exercise, "review", None, None, None, [], "Exercise target configuration is required.", [])
-    basis = (f"total resistance ({config.bodyweight_load:g} lb bodyweight + external load)"
-             if config.bodyweight_load else "recorded working load")
+    basis = (
+        f"total resistance ({config.bodyweight_load:g} lb bodyweight + external load)"
+        if config.bodyweight_load
+        else "recorded external load only"
+        if config.allow_zero_external_load
+        else "recorded working load"
+    )
     if len(exercise_history) < config.min_history_sessions:
         return Recommendation(exercise, "review", None, None, (config.target_min_reps, config.target_max_reps), [],
                               f"Need {config.min_history_sessions} valid sessions; found {len(exercise_history)}.", [],
@@ -203,7 +213,11 @@ def recommend_next_session(
             return Recommendation(exercise, "review", None, None,
                                   (config.target_min_reps, config.target_max_reps), [],
                                   "Set numbers and repetitions must be whole numbers; review data before recommending.", contexts, weight_basis=basis)
-        if any(value <= 0 for value in raw_numbers + raw_reps) or any(value <= 0 for value in raw_weights):
+        invalid_weight = any(
+            value < 0 or (value == 0 and not config.allow_zero_external_load)
+            for value in raw_weights
+        )
+        if any(value <= 0 for value in raw_numbers + raw_reps) or invalid_weight:
             return Recommendation(exercise, "review", None, None,
                                   (config.target_min_reps, config.target_max_reps), [],
                                   "Working-set data contains nonpositive set numbers, repetitions, or weight; review before recommending.", contexts, weight_basis=basis)
@@ -246,10 +260,19 @@ def recommend_next_session(
     recommended, bounds_reason = _weight_for(action, latest_weight, config)
     if bounds_reason:
         action, reason = "review", bounds_reason
-    previous_external = (float(latest["External_Load"].iloc[-1])
-                         if "External_Load" in latest else None)
-    recommended_external = (round(recommended - config.bodyweight_load, 4)
-                            if recommended is not None and config.bodyweight_load else None)
+    previous_external = (
+        float(latest["External_Load"].iloc[-1])
+        if "External_Load" in latest
+        else latest_weight if config.allow_zero_external_load
+        else None
+    )
+    recommended_external = (
+        round(recommended - config.bodyweight_load, 4)
+        if recommended is not None and config.bodyweight_load
+        else round(recommended, 4)
+        if recommended is not None and config.allow_zero_external_load
+        else None
+    )
     return Recommendation(exercise, action, latest_weight, recommended,
                           (config.target_min_reps, config.target_max_reps), latest_reps, reason, contexts,
                           basis, previous_external, recommended_external)

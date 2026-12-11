@@ -28,8 +28,14 @@ def chronological_split(
         raise ValueError("At least three distinct workout dates are required.")
     # Compute boundaries from unique dates, not rows, to keep same-day sessions together.
     train_end = max(1, int(len(dates) * train_fraction))
-    validation_end = max(train_end + 1, int(len(dates) * (train_fraction + validation_fraction)))
+    validation_end = max(
+        train_end + 1,
+        int(len(dates) * (train_fraction + validation_fraction)),
+    )
     validation_end = min(validation_end, len(dates) - 1)
     train_dates, validation_dates = dates[:train_end], dates[train_end:validation_end]
     test_dates = dates[validation_end:]
-    return tuple(frame.loc[frame["Date"].isin(part)].copy() for part in (train_dates, validation_dates, test_dates))
+    return tuple(
+        frame.loc[frame["Date"].isin(part)].copy()
+        for part in (train_dates, validation_dates, test_dates)
+    )

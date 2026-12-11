@@ -4,7 +4,10 @@ import pandas as pd
 
 
 def build_exercise_sessions(
-    frame: pd.DataFrame, exercise: str, bodyweight_load: float = 0.0
+    frame: pd.DataFrame,
+    exercise: str,
+    bodyweight_load: float = 0.0,
+    allow_zero_external_load: bool = False,
 ) -> tuple[list[pd.DataFrame], list[str]]:
     """Build validated, ordered working-set sessions for one exercise.
 
@@ -12,6 +15,7 @@ def build_exercise_sessions(
         frame: Prepared workout rows with parsed dates and Boolean warm-up flags.
         exercise: Exact exercise name to select.
         bodyweight_load: Bodyweight offset in pounds; external load is added to it.
+        allow_zero_external_load: Whether a recorded external load of zero is valid.
 
     Returns:
         Chronologically sorted session DataFrames and warnings for excluded data.
@@ -42,12 +46,15 @@ def build_exercise_sessions(
         warnings.append(f"{len(inconsistent_ids)} workout IDs map to multiple dates; affected sessions require review.")
         selected = selected.loc[~selected["Workout_ID"].isin(inconsistent_ids)]
     sessions: list[pd.DataFrame] = []
-    # Validate set order and convert bodyweight plus added load into total resistance.
+    # Validate set order and convert added load to total resistance only when configured.
     for (workout_id, date), group in selected.groupby(["Workout_ID", "Date"], sort=False):
         ordered = group.sort_values("Set_Number", kind="stable").copy()
-        if (ordered["Weight"] < 0).any() or (ordered["Reps"] <= 0).any() or (
-            bodyweight_load == 0 and (ordered["Weight"] <= 0).any()
-        ):
+        invalid_zero_load = (
+            bodyweight_load == 0
+            and not allow_zero_external_load
+            and (ordered["Weight"] == 0).any()
+        )
+        if (ordered["Weight"] < 0).any() or invalid_zero_load or (ordered["Reps"] <= 0).any():
             warnings.append(f"Workout {workout_id} has invalid load or nonpositive repetitions; review required.")
             continue
         if ordered["Set_Number"].duplicated().any():
