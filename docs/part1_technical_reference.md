@@ -4,7 +4,7 @@ This document consolidates the baseline, data methodology, supervised model audi
 
 ## Baseline validation
 
-**Dataset scope:** Unless a section explicitly says public sample, the historical metrics below describe the refreshed owner’s full private workbook evaluation after the latest two workout dates were added. They are not reproduced by the limited public sample; use Notebook 05 to recompute results from `data/public/workout_sample.csv`.
+**Dataset scope:** Historical metrics below describe the refreshed full private workbook evaluation after the latest two workout days were added. The six notebooks’ saved tables and plots were also generated from this full workbook, with dates shifted in memory. The full workbook is not included in this public repository. Notebook 05 and the other notebook code fall back to `data/public/workout_sample.csv` on public clones, so their rerun results will differ from the saved full-history outputs.
 
 ## Frozen configuration
 

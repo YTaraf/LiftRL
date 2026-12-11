@@ -8,7 +8,7 @@ The project is a research portfolio, not a validated training recommendation sys
 
 The public dataset, [`data/public/workout_sample.csv`](data/public/workout_sample.csv), contains 1,221 set-level rows from 61 selected workouts, with 36 exercise names represented. It is a limited sample of personal workout records, not a synthetic dataset or a representation of the full 6,092-row, 305-workout source history. Public workout IDs are remapped; dates are shifted consistently to preserve ordering and intervals. The sample retains the fields needed for analysis, including exercise, load, repetitions, warm-up status, and muscle labels. See [the sample notes](data/public/README.md) and the [per-workout summary](data/public/selected_public_workouts.csv).
 
-The original workbook is not included. It stays at `data/raw/Exercise_History.xlsx` locally and is ignored by Git. Notebooks prefer that file when present and otherwise use the public sample; the saved notebook outputs in this release were generated from the public sample. Full-history results described below are labeled separately and may not be reproduced from the smaller sample.
+The original workbook is not included. It stays at `data/raw/Exercise_History.xlsx` locally and is ignored by Git. Notebook code prefers that file when present and otherwise uses the public sample. The saved notebook tables, charts, and metrics in this release were generated from the complete local history; dates were shifted in memory. These full-history-derived outputs are being shared intentionally, but the source workbook and complete set-level records are not included. A public clone can rerun the notebooks on the limited sample, but its results will differ and cover less history.
 
 The data pipeline validates the set-level schema, parses dates and numeric fields, checks duplicates and missing values, identifies inconsistent workout/set numbering, and excludes warm-ups from progression histories. It keeps exercise sessions and dates together for chronological evaluation. Per-exercise configuration records repetition targets, expected working sets, load increments, loading conventions, and history requirements. Targets are capped at 10 reps. Pull-Ups and Hanging Leg Raises use a 170 lb bodyweight component plus recorded external load.
 
@@ -60,7 +60,7 @@ Run all six Jupyter notebooks from a clean kernel, in numerical order:
 5. [04 — RL training and simulation evaluation](notebooks/04_rl_training_and_evaluation.ipynb)
 6. [05 — Part 1 model findings](notebooks/05_model_findings.ipynb)
 
-The outputs saved in the notebooks are from the limited public sample. On the owner's machine, rerunning them uses the full local workbook if present; those results will differ.
+The outputs currently saved in all six notebooks are full-history results. In this working copy, the local workbook is available; on a public clone it is absent, so the same code falls back to `data/public/workout_sample.csv` and regenerates smaller-scope results.
 
 ## License
 
