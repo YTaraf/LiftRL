@@ -62,7 +62,6 @@ Run all six Jupyter notebooks from a clean kernel, in numerical order:
 
 The outputs saved in the notebooks are from the limited public sample. On the owner's machine, rerunning them uses the full local workbook if present; those results will differ.
 
-## Repository notes
+## License
 
-- The owner-facing presentation guide and private release-review manifest are excluded from Git.
-- No software license is provided; the repository is public-facing research code, but reuse permissions have not been granted by a license.
+Original LiftRL project code and documentation are licensed under the [MIT License](LICENSE), copyright 2026 Yahia Taraf. Third-party dependencies and other materials with separate licensing requirements retain their own terms; the MIT License does not automatically apply to them or to the workout dataset.
