@@ -4,8 +4,6 @@ LiftRL is a completed Part 1 educational research prototype for personalized wor
 
 The project is a research portfolio, not a validated training recommendation system. Its data records workouts performed, not direct muscle-growth outcomes or the results of untried loads.
 
-The detailed academic manuscript is maintained in the local `docs/paper/` folder, which is intentionally excluded from Git. This repository summarizes its full-history findings below and in the notebooks without publishing the private workbook or individual set records.
-
 ## Dataset and preparation
 
 The public dataset, [`data/public/workout_sample.csv`](data/public/workout_sample.csv), contains 1,221 set-level rows from 61 selected workouts, with 36 exercise names represented. It is a limited sample of personal workout records, not a synthetic dataset or a representation of the full 6,092-row, 305-workout source history. Public workout IDs are remapped; dates are shifted consistently to preserve ordering and intervals. The sample retains the fields needed for analysis, including exercise, load, repetitions, warm-up status, and muscle labels. See [the sample notes](data/public/README.md) and the [per-workout summary](data/public/selected_public_workouts.csv).
